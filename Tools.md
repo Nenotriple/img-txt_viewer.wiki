@@ -2,46 +2,45 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
 
 # Index
 
- **Shortcuts**
- - [ALT+LEFT/RIGHT](): Quickly move between img-txt pairs.
- - [SHIFT+DEL](): Send the current pair to a local trash folder.
- - [ALT](): Cycle through auto-suggestions.
- - [TAB](): Insert the highlighted suggestion.
- - [CTRL+S](): Save the current text file.
- - [CTRL+E](): Jump to the next empty text file.
- - [CTRL+R](): Jump to a random img-txt pair.
- - [CTRL+F](): Highlight all duplicate words.
- - [CTRL+Z / CTRL+Y](): Undo/Redo.
- - [F5](): Refresh the text box.
- - [Middle-click]() a tag to delete it.
+ **✂️Shortcuts**
+ - [ALT+LEFT/RIGHT](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#altleftright): Quickly move between img-txt pairs.
+ - [SHIFT+DEL](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#shiftdel): Send the current pair to a local trash folder.
+ - [ALT](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#alt): Cycle through auto-suggestions.
+ - [TAB](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#tab): Insert the highlighted suggestion.
+ - [CTRL+S](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#ctrls): Save the current text file.
+ - [CTRL+E](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#ctrle): Jump to the next empty text file.
+ - [CTRL+R](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#ctrlr): Jump to a random img-txt pair.
+ - [CTRL+F](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#ctrlf): Highlight all duplicate words.
+ - [CTRL+Z / CTRL+Y](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#ctrlz--ctrly): Undo/Redo.
+ - [F5](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#f5): Refresh the text box.
+ - [Middle-click](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#middle-click) a tag to delete it.
 
- **Text Tools**
- - [Search and Replace](): Edit all text files at once.
- - [Prefix](): Insert text at the START of all text files.
- - [Append](): Insert text at the END of all text files.
- - [Filter](): Filter pairs based on matching tags, blank or missing txt files, and more.
- - [Highlight](): Always highlight specific text when displaying tags.
- - [Batch Tag Delete](): View all tags in a directory as a list, and quickly delete them.
- - [Cleanup Text](): Fix typos in all text files of the selected folder, such as duplicate tags, multiple spaces or commas, missing spaces, and more.
+ **📜Text Tools**
+ - [Search and Replace](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#search-and-replace): Edit all text files at once.
+ - [Prefix](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#prefix): Insert text at the START of all text files.
+ - [Append](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#append): Insert text at the END of all text files.
+ - [Filter](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#filter): Filter pairs based on matching tags, blank or missing txt files, and more.
+ - [Highlight](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#highlight): Always highlight specific text when displaying tags.
+ - [Batch Tag Delete](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#batch-tag-delete): View all tags in a directory as a list, and quickly delete them.
+ - [Cleanup Text](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#cleanup-text): Fix typos in all text files of the selected folder, such as duplicate tags, multiple spaces or commas, missing spaces, and more.
 
+ **📷Image Tools**
+ - [Batch Resize Images](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#batch-resize-images): Resize images using several methods.
+ - [Resize Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#resize-image): Resize the current image either by exact resolution or percentage.
+ - [Upscale Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#upscale-image): Upscale the current image using [R-ERSGAN](https://github.com/xinntao/Real-ESRGAN).
+ - [Crop Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#crop-image): Crop the current image to a square or freeform ratio.
+ - [Expand Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#expand-image): Expand an image to a square ratio instead of cropping.
 
- **Image Tools**
- - [Batch Resize Images](): Resize images using several methods.
- - [Resize Image](): Resize the current image either by exact resolution or percentage.
- - [Crop Image](): Crop the current image to a square or freeform ratio.
- - [Expand Image](): Expand an image to a square ratio instead of cropping.
-
- **Other Tools**
- - [Find Duplicate Files](): Find and separate any duplicate files into a folder.
- - [Rename and Convert Pairs](): Automatically rename files using a neat and tidy formatting.
- - [My Tags](): Quickly add your own tags to be used as autocomplete suggestions.
+ **📦Other Tools**
+ - [Find Duplicate Files](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#find-duplicate-files): Find and separate any duplicate files into a folder.
+ - [Rename and Convert Pairs](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#rename-and-convert-pairs): Automatically rename files using a neat and tidy formatting.
+ - [My Tags](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#my-tags): Quickly add your own tags to be used as autocomplete suggestions.
 
 ---
 
 <br>
-<br>
 
-## Shortcuts
+## ✂️Shortcuts
 
 ### ALT+LEFT/RIGHT
 
@@ -131,9 +130,8 @@ The entire comma sepparated value will be deleted.
 ---
 
 <br>
-<br>
 
-## Text Tools
+## 📜Text Tools
 
 ### Search and Replace
 
@@ -270,9 +268,8 @@ To: `dog, solo, happy`
 ---
 
 <br>
-<br>
 
-## Image Tools
+## 📷Image Tools
 
 ### Batch Resize Images
 
@@ -376,9 +373,8 @@ This tool works great for images with solid or very smooth gradient backgrounds.
 ---
 
 <br>
-<br>
 
-## Other Tools
+## 📦Other Tools
 
 ### Find Duplicate Files
 
