@@ -21,6 +21,7 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
  - [Append](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#append): Insert text at the END of all text files.
  - [Filter](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#filter): Filter pairs based on matching tags, blank or missing txt files, and more.
  - [Highlight](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#highlight): Always highlight specific text when displaying tags.
+ - [My Tags](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#my-tags): Quickly add your own tags to be used as autocomplete suggestions.
  - [Batch Tag Delete](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#batch-tag-delete): View all tags in a directory as a list and quickly delete them.
  - [Cleanup Text](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#cleanup-text): Fix common typos in all text files in the selected folder, such as duplicate tags, multiple spaces or commas, missing spaces, and more.
 
@@ -34,7 +35,7 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
  **📦Other Tools**
  - [Find Duplicate Files](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#find-duplicate-files): Find and separate any duplicate files into a folder.
  - [Rename and Convert Pairs](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#rename-and-convert-pairs): Automatically rename files using a neat and tidy formatting.
- - [My Tags](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#my-tags): Quickly add your own tags to be used as autocomplete suggestions.
+
 
 ---
 
@@ -65,6 +66,11 @@ Also available via the Tools menu and the image right-click context menu.
 ### ALT
 
 With the primary text box in focus, press `LEFT-ALT` or `RIGHT-ALT` to move the autocomplete selector left or right.
+
+---
+### TAB
+
+With the primary text box in focus, press `TAB` to insert the selected autocomplete tag.
 
 ---
 ### CTRL+S
