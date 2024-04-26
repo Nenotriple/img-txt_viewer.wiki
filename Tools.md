@@ -27,7 +27,7 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
  **📷Image Tools**
  - [Batch Resize Images](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#batch-resize-images): Resize images using several methods.
  - [Resize Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#resize-image): Resize the current image either by exact resolution or percentage.
- - [Upscale Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#upscale-image): Upscale the current image using [R-ERSGAN](https://github.com/xinntao/Real-ESRGAN).
+ - [Upscale Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#upscale-image): Upscale the current image using [R-ESRGAN](https://github.com/xinntao/Real-ESRGAN).
  - [Crop Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#crop-image): Crop the current image to a square or freeform ratio.
  - [Expand Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#expand-image): Expand an image to a square ratio instead of cropping.
 
