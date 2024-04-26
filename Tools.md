@@ -1,4 +1,4 @@
-img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, and some others that may be helpful outside this space.
+img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, as well as some others that may be helpful outside of this space.
 
 # Index
 
@@ -21,8 +21,8 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
  - [Append](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#append): Insert text at the END of all text files.
  - [Filter](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#filter): Filter pairs based on matching tags, blank or missing txt files, and more.
  - [Highlight](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#highlight): Always highlight specific text when displaying tags.
- - [Batch Tag Delete](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#batch-tag-delete): View all tags in a directory as a list, and quickly delete them.
- - [Cleanup Text](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#cleanup-text): Fix typos in all text files of the selected folder, such as duplicate tags, multiple spaces or commas, missing spaces, and more.
+ - [Batch Tag Delete](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#batch-tag-delete): View all tags in a directory as a list and quickly delete them.
+ - [Cleanup Text](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#cleanup-text): Fix common typos in all text files in the selected folder, such as duplicate tags, multiple spaces or commas, missing spaces, and more.
 
  **📷Image Tools**
  - [Batch Resize Images](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/_edit#batch-resize-images): Resize images using several methods.
@@ -46,9 +46,9 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
 
 With the primary text box in focus, press `ALT+LEFT` or `ALT+RIGHT` to move between img-txt pairs.
 
-`ALT+LEFT` moves back to the previous image.
+`ALT+LEFT` Moves back to the previous image.
 
-`ALT+RIGHT` moves forward to the next image
+`ALT+RIGHT` Moves forward to the next image.
 
 ---
 ### SHIFT+DEL
@@ -59,7 +59,7 @@ The trash folder is created in the selected directory.
 
 When closing the app, you'll be asked if you want to permanently delete the trash folder.
 
-Also available via the Tools menu, and the image right-click context menu.
+Also available via the Tools menu and the image right-click context menu.
 
 ---
 ### ALT
@@ -85,7 +85,7 @@ Also available via the index entry right-click context menu.
 ---
 ### CTRL+R
 
-With the primary text box in focus, press `CTRL+R` to jump to a random img-txt pair
+With the primary text box in focus, press `CTRL+R` to jump to a random img-txt pair.
 
 Also available via the index entry right-click context menu.
 
@@ -102,30 +102,30 @@ Example text: "this cute **dog**, happy **dog**gy, small **dog**"
 
 Also available via the primary text box right-click context menu.
 
- ---
+---
 ### CTRL+Z / CTRL+Y
 
-With the primary text box in focus, press `CTRL+Z` to undo the last action, or `CTRL+Y` to redo the last undo.
+With the primary text box in focus, press `CTRL+Z` to undo the last action or `CTRL+Y` to redo the last undo.
 
 *(Limited to keyboard and autocomplete actions)*
 
 Also available via the primary text box right-click context menu.
 
- ---
+---
 ### F5
 
 With the primary text box in focus, press `F5` to refresh the displayed text file.
 
-Useful when you've made edits outside the app.
+It's useful when you've made edits outside the app.
 
 Also available via the primary text box right-click context menu.
 
- ---
+---
 ### Middle-click
 
 With the mouse over a tag in the primary text box, press the `Middle-Click` mouse button to delete the entire tag.
 
-The entire comma sepparated value will be deleted.
+The entire comma separated value will be deleted.
 
 ---
 
@@ -149,7 +149,7 @@ This will replace all instances of `the big brown dog` with `the big red dog`.
 
  - **Undo**
    - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
-   - Pressing `Undo` will restore the text backup. `Undo` only creates 1 history of backups and using another tool will erase the previous backup.
+   - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 ---
 ### Prefix
@@ -160,7 +160,7 @@ This means that the entered text will appear at the start of each text file.
 
  - **Undo**
    - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
-   - Pressing `Undo` will restore the text backup. `Undo` only creates 1 history of backups and using another tool will erase the previous backup.
+   - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 ---
 ### Append
@@ -171,7 +171,7 @@ This means that the entered text will appear at the end of each text file.
 
  - **Undo**
    - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
-   - Pressing `Undo` will restore the text backup. `Undo` only creates 1 history of backups and using another tool will erase the previous backup.
+   - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 ---
 ### Filter
@@ -219,19 +219,19 @@ Use this text box to quickly edit the `my_tags.csv` file, allowing you to easily
 
 Via the `Tools Menu`.
 
-This stand-alone tool allows you to view all tags (comma sepparated values) from all text files in the selected folder.
+This stand-alone tool allows you to view all tags (comma separated values) from all text files in the selected folder.
 
-Tags are sorted by occurance but can also be sorted alphabetically using the `Change Sort` button.
+Tags are sorted by occurrence but can also be sorted alphabetically using the `Change Sort` button.
 
 Left-Click a tag to delete it from all text files.
 
-Press `Delete <` to open a dialog allowing you to delete all tags with an occurance less than or equal to the value you input.
+Press `Delete <` to open a dialog allowing you to delete all tags with an occurrence less than or equal to the value you input.
 
-Select multiple tags using the checkbutton to the right of a tag then press `Delete Selected` to deleted all selected tags.
+Select multiple tags using the checkbutton to the right of a tag, then press `Delete Selected` to delete all selected tags.
 
-Right-click the checkbuttons to select all.
+Right-click a checkbutton to select all.
 
-You can filter tags using the text box using fuzzy search.
+You can filter tags using the text box, tags are matched using fuzzy search.
 
  - **Undo**
    - When opening or choosing a directory, Batch Tag Delete creates backups of all text files.
@@ -242,7 +242,7 @@ You can filter tags using the text box using fuzzy search.
 
 Via the `Tools Menu`.
 
-This operation will clean all text files from typos like: duplicate tags, extra commas, extra spaces, trailing commas/spaces, commas without spaces, and more.
+This operation will clean all text files from typos like: duplicate tags, extra commas, extra spaces, trailing commas and spaces, commas without spaces, and more.
 
 This is also performed whenever saving text and the option `Cleaning Text on Save` is enabled.
 So if you write all your tags with the app and the option enabled, it won't do anything.
@@ -253,17 +253,25 @@ From: ` ,dog,solo,  ,happy  ,,`
 
 To: `dog, solo, happy`
 
-
  - Full list of cleanup operations:
-   - *Remove duplicate tags*:For example, if the input text is `apple apple banana banana`, the output would be `apple banana`.
-   - *Replace a period followed by a space with a comma and a space*: For example, if the input text is `Hello. World.`, the output would be `Hello, World`.
-   - *Replace one or more spaces surrounded by optional commas with a single comma*: For example, if the input text is `Hello , World`, the output would be `Hello,World`.
-   - *Replace multiple spaces with a single space*: For example, if the input text is `Hello   World`, the output would be `Hello World`.
-   - *Replace multiple commas with a single comma*: For example, if the input text is `Hello,,,World`, the output would be `Hello,World`.
-   - *Replace multiple backslashes with a single backslash*: For example, if the input text is `Hello \\(World\)`, the output would be `Hello \(World\)`.
-   - *Remove removes leading and trailing commas from the end of the text*: For example, if the input text is `,Hello,World,`, the output would be `Hello,World`.
-   - *Remove removes leading and trailing spaces from the end of the text*: For example, if the input text is ` Hello World `, the output would be `Hello World`.
-   - *Add a space after a comma if it’s not already there*: For example, if the input text is `Hello,World`, the output would be `Hello, World`.
+   - Remove duplicate tags:
+     - Input: `apple apple banana banana`, Output: `apple banana`
+   - Replace a period followed by a space with a comma and a space:
+     - Input: `Hello. World.`, Output: `Hello, World`
+   - Replace one or more spaces surrounded by optional commas with a single comma:
+     - Input: `Hello , World`, Output: `Hello,World`
+   - Replace multiple spaces with a single space:
+     - Input: `Hello   World`, Output: `Hello World`
+   - Replace multiple commas with a single comma:
+     - Input: `Hello,,,World`, Output: `Hello,World`
+   - Replace multiple backslashes with a single backslash:
+     - Input: `Hello \\(World\)`, Output: `Hello \(World\)`
+   - Remove removes leading and trailing commas from the end of the text:
+     - Input: `,Hello,World,`, Output: `Hello,World`
+   - Remove removes leading and trailing spaces from the end of the text:
+     - Input: ` Hello World `, Output: `Hello World`
+   - Add a space after a comma if it’s not already there:
+     - Input: `Hello,World`, Output: `Hello, World`
 
 ---
 
@@ -280,47 +288,47 @@ This stand-alone tool allows you to resize all images in a folder using various 
 Supported Filetypes: `jpg`, `jpeg`, `png`, `webp`, `bmp`, `tif`, `tiff`
 
  - Resize To:
-   - *Resize to Resolution*: Resize to a specific width and height ignoring aspect ratio.
+   - *Resize to Resolution*: Resize to a specific width and height, ignoring aspect ratio.
    - *Resize to Percentage*: Resize the image by a percent scale.
    - *Resize to Width*: Target the image width and resize it.
    - *Resize to Height*: Target the image height and resize it.
-   - *Resize to Shorter side*: Resize the shorter side of the image.
-   - *Resize to Longer side*: Resize the longer side of the image.
+   - *Resize to Shorter Side*: Resize the shorter side of the image.
+   - *Resize to Longer Side*: Resize the longer side of the image.
 
  - Resize Condition:
-   - *Upscale and Downscale*: Resize the image to the new dimensions regardless of whether they're larger or smaller than the original dimensions.
+   - *Upscale and Downscale*: Resize the image to the new dimensions, regardless of whether they're larger or smaller than the original dimensions.
    - *Upscale Only*: Resize the image if the new dimensions are larger than the original dimensions.
    - *Downscale Only*: Resize the image if the new dimensions are smaller than the original dimensions.
 
  - Filetype:
    - Select 'AUTO' to output with the same filetype as the input image.
-   - Alternatively, choose a specific filetype (JPG, PNG, WEBP) to force all images to be saved with the chosen type.
-   - JPG and WEPB are always saved with the highest quality possible.
+   - Alternatively, choose a specific filetype (JPG, PNG, or WEBP) to force all images to be saved with the chosen type.
+   - JPG and WEBP are always saved with the highest quality possible.
 
  - Use Output Folder:
-   - If enabled, a folder `Resize Output` will be created and the resized images will output there.
+   - If enabled, a folder `Resize Output` will be created, and the resized images will output there.
    - If disabled, the resized images will output to the selected directory.
 
  - Overwrite Files:
    - if enabled, images will be overwritten when a filename conflict occurs.
-   - if disabled, conflicting files will have '_#' appened to the filename.
+   - if disabled, conflicting files will have '_#' appended to the filename.
 
 ---
 ### Resize Image
 
 Via the `Tools Menu` or the `image right-click context menu`.
 
-Resize the currently displayed image using an exact resolution, or by a percent scale.
+Resize the currently displayed image using an exact resolution or by a percent scale.
 
-Lock the aspect ratio to easily edit the width/heigth values without squishing or stretching the image.
+Lock the aspect ratio to easily edit the width or height values without squishing or stretching the image.
 
 Unlock the aspect ratio to allow entering a value that squishes or stretches the image.
 
-For JPG and WEBP you can adjust the output quality from 10%, to 100%.
+For JPG and WEBP, you can adjust the output quality from 10%, to 100%.
 
 You can choose between the following resize methods: `Lanczos`, `Nearest`, `Bicubic`, `Hamming`, `Bilinear`, and `Box`. Lanczos is the recommended method.
 
-As you adjust the various settings you can see the new dimensions and image size update in realtime.
+As you adjust the various settings, you can see the new dimensions and image size update in real time.
 
 ---
 ### Upscale Image
@@ -344,7 +352,7 @@ Upscale the currently displayed image using [R-ESRGAN](https://github.com/xinnta
 
 Via the `Tools Menu` or the `image right-click context menu`.
 
-Crop the currently displayed image in a popup window.
+Crop the currently displayed image in a pop-up window.
 
  - Drag with the mouse to define the area that will be cropped, and then press `Space` or use the `Right-Click Context Menu` to save the crop.
  - Click anywhere outside the crop area to clear the rectangle.
@@ -366,7 +374,7 @@ This tool works by expanding the shorter side to a square resolution divisible b
    - A portrait image would expand like this: input=`||`, output=`| |`
    - A portrait image would expand like this: input=`| |`, output=`||`
 
-After expanding, a new image will be saved in the same format and directory as the original and with `_ex` appended to the filename.
+After expanding, a new image will be saved in the same format and directory as the original, with `_ex` appended to the filename.
 
 This tool works great for images with solid or very smooth gradient backgrounds. It's not intended to be useful for images without simple backgrounds.
 
@@ -380,8 +388,8 @@ This tool works great for images with solid or very smooth gradient backgrounds.
 
 Via the `Tools Menu`.
 
-This stand-alone tool allows you to find all duplicate files in a folder, or subfolders* and move them out for easy sorting.
-It works by generating and comparing a hash value for each image. You can use either `MD5`, or `SHA-256`. MD5 is faster and generally shouldn't result in false positive detections *(99.9% of the time it's fine)*. SHA-256 is slower but should be much more resistant to false positives.
+This stand-alone tool allows you to find all duplicate files in a folder, or subfolder* and move them out for easy sorting.
+It works by generating and comparing a hash value for each image. You can use either `MD5`, or `SHA-256`. MD5 is faster and generally shouldn't result in false positive detections *(99.9% of the time, it's fine)*. SHA-256 is slower but should be much more resistant to false positives.
 
  - Duplicate files will be moved to a `_Duplicate__Files` folder within the scanned directory.
  - Single or Both:
@@ -410,7 +418,7 @@ This will rename and covert all images and text* files in the selected directory
 
 Files are saved to a `Renamed Output` folder, nothing is overwritten.
 
-Images are converted to `JPG` type (except for `GIF` files) and then each img-txt pair is renamed in sequential order using padded zeros to ensure 5 characters.
+Images are converted to `JPG` type (except for `GIF` files), and then each img-txt pair is renamed in sequential order using padded zeros to ensure 5 characters.
 
 Example input pair: `aH15520.jpg`, `AH15520.txt`
 
