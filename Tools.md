@@ -1,7 +1,7 @@
 img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, and some others that may be helpful outside this space.
 
 
-Shortcuts
+# Shortcuts
  - [ALT+LEFT/RIGHT](): Quickly move between img-txt pairs.
  - [SHIFT+DEL](): Send the current pair to a local trash folder.
  - [ALT](): Cycle through auto-suggestions.
@@ -15,7 +15,6 @@ Shortcuts
  - [Middle-click]() a tag to delete it.
 
 # Text Tools
-
  - [Search and Replace](): Edit all text files at once.
  - [Prefix](): Insert text at the START of all text files.
  - [Append](): Insert text at the END of all text files.
@@ -26,14 +25,12 @@ Shortcuts
 
 
 # Image Tools
-
  - [Batch Resize Images](): Resize images using several methods.
  - [Resize Image](): Resize the current image either by exact resolution or percentage.
  - [Crop Image](): Crop the current image to a square or freeform ratio.
  - [Expand Image](): Expand an image to a square ratio instead of cropping.
 
 # Other Tools
-
  - [Find Duplicate Files](): Find and separate any duplicate files in a folder.
  - [Rename and Convert Pairs](): Automatically rename files using a neat and tidy formatting.
  - [My Tags](): Quickly add your own tags to be used as autocomplete suggestions.
