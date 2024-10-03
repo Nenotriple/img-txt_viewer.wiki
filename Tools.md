@@ -1,5 +1,9 @@
 img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, as well as some others that may be helpful outside of this space.
 
+_The info here has not been updated for several months. Though many aspects of the app have gone unchanged, some topics here may be incorrect or missing. Sorry!_
+***
+
+
 # Index
 
  **✂️Shortcuts**
@@ -420,7 +424,7 @@ It works by generating and comparing a hash value for each image. You can use ei
 
 Via the `Tools Menu`.
 
-This will rename and covert all images and text* files in the selected directory. **(Only rename text files)*
+This will rename and convert all images and text* files in the selected directory. **(Only rename text files)*
 
 Files are saved to a `Renamed Output` folder, nothing is overwritten.
 
