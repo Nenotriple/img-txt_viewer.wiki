@@ -2,7 +2,6 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
 
 ${\textsf{\color{red}The info here has not been updated for several months. Though many aspects of the app have gone unchanged, some topics here may be incorrect or missing. Sorry!}}$
 
-***
 
 
 # Index
