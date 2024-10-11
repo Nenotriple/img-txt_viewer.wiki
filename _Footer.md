@@ -1,1 +1,1 @@
-✨Have something you want to add/change? Feel free to create an [Issue](https://github.com/Nenotriple/img-txt_viewer/issues) and I will look into it!
+✨Interested in making edits? Please create an [issue](https://github.com/Nenotriple/img-txt_viewer/issues) and I will look into it! Thank you.
