@@ -1,7 +1,12 @@
+# 👷🏽‍♀️ Under Construction!
+
+_"Making something... Nurturing something is really great. You can see and learn so many things from the process."_
+
+🚧 ${\textsf{\color{red}The info here has not been updated for several months. Some topics may be incorrect or missing. Sorry!}}$ 🚧
+
+---
+
 img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, as well as some others that may be helpful outside of this space.
-
-${\textsf{\color{red}The info here has not been updated for several months. Some topics may be incorrect or missing. Sorry!}}$
-
 
 
 # Index
