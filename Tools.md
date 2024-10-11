@@ -1,6 +1,7 @@
 img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, as well as some others that may be helpful outside of this space.
 
-_The info here has not been updated for several months. Though many aspects of the app have gone unchanged, some topics here may be incorrect or missing. Sorry!_
+${\textsf{\color{red}The info here has not been updated for several months. Though many aspects of the app have gone unchanged, some topics here may be incorrect or missing. Sorry!}}$
+
 ***
 
 
