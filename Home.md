@@ -1,442 +1,911 @@
-# 👷🏽‍♀️ Under Construction!
+*"Making something... Nurturing something is really great. You can see and learn so many things from the process."*
 
-_"Making something... Nurturing something is really great. You can see and learn so many things from the process."_
 
-🚧 ${\textsf{\color{red}The info here has not been updated for several months. Some topics may be incorrect or missing. Sorry!}}$ 🚧
+# User Guide
 
----
 
-img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, as well as some others that may be helpful outside of this space.
+img-txt_viewer comes with many tools that help ease the process of manually creating a training dataset, as well as some others that may be helpful outside of this scope.
+
+The following guide will provide an overview of the various tools and features available in the application, along with detailed instructions on how to use them effectively.
+
+If you have any questions, need further assistance, or anything else, please feel free to [create an issue](https://github.com/Nenotriple/img-txt_viewer/issues/new) in the repo.
 
 
 # Index
 
- **✂️Shortcuts**
- - [ALT+LEFT/RIGHT](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#altleftright): Quickly move between img-txt pairs.
- - [SHIFT+DEL](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#shiftdel): Send the current pair to a local trash folder.
- - [ALT](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#alt): Cycle through auto-suggestions.
- - [TAB](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#tab): Insert the highlighted suggestion.
- - [CTRL+S](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#ctrls): Save the current text file.
- - [CTRL+E](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#ctrle): Jump to the next empty text file.
- - [CTRL+R](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#ctrlr): Jump to a random img-txt pair.
- - [CTRL+F](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#ctrlf): Highlight all duplicate words.
- - [CTRL+Z / CTRL+Y](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#ctrlz--ctrly): Undo/Redo.
- - [F5](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#f5): Refresh the text box.
- - [Middle-click](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#middle-click) a tag to delete it.
+**✂️ Shortcuts**
+- [`ALT+LEFT/RIGHT`](#altleftright) - Quickly move between img-txt pairs.
+- [`SHIFT+DEL`](#shiftdel) - Send the current pair to a local trash folder.
+- [`ALT`](#alt) - Cycle through autocomplete suggestions.
+- [`TAB`](#tab) - Insert the highlighted suggestion.
+- [`CTRL+S`](#ctrls) - Save the current text file.
+- [`CTRL+E`](#ctrle) - Jump to the next empty text file.
+- [`CTRL+R`](#ctrlr) - Jump to a random img-txt pair.
+- [`CTRL+F`](#ctrlf) - Highlight all duplicate words.
+- [`CTRL+Z / CTRL+Y`](#ctrlz--ctrly) - Undo/Redo.
+- [`CTRL+W`](#ctrlw) - Close the window.
+- [`F1`](#f1-popup-zoom) - Toggle zoom popup.
+- [`F2`](#f2) - Open the Image-Grid view.
+- [`F4`](#f4) - Open the current image in your default editor.
+- [`F5`](#f5) - Open Batch Tag Edit.
+- [`Middle-click`](#middle-click) - Middle-click a tag to delete it.
 
- **📜Text Tools**
- - [Search and Replace](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#search-and-replace): Edit all text files at once.
- - [Prefix](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#prefix): Insert text at the START of all text files.
- - [Append](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#append): Insert text at the END of all text files.
- - [Filter](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#filter): Filter pairs based on matching tags, blank or missing txt files, and more.
- - [Highlight](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#highlight): Always highlight specific text when displaying tags.
- - [My Tags](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#my-tags): Quickly add your own tags to be used as autocomplete suggestions.
- - [Batch Tag Delete](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#batch-tag-delete): View all tags in a directory as a list and quickly delete them.
- - [Cleanup Text](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#cleanup-text): Fix common typos in all text files in the selected folder, such as duplicate tags, multiple spaces or commas, missing spaces, and more.
+**📜 Text Tools**
+- [`Search and Replace`](#search-and-replace) - Find and replace text across all text files.
+- [`Prefix`](#prefix) - Insert text at the start of all text files.
+- [`Append`](#append) - Insert text at the end of all text files.
+- [`AutoTag`](#autotag) - Automatically tag images using ONNX vision models.
+- [`Filter`](#filter) - Filter pairs based on text, missing text files, and more.
+- [`Highlight`](#highlight) - Always highlight specific text.
+- [`My Tags`](#my-tags) - Add your custom tags for autocomplete suggestions.
+- [`Batch Tag Edit`](#batch-tag-edit) - Edit and manage tags with a user-friendly interface.
+- [`Create Wildcard From Captions`](#create-wildcard-from-captions) - Combine all captions into one text file.
+- [`Cleanup Text`](#cleanup-text) - Fix typos across all text files.
 
- **📷Image Tools**
- - [Batch Resize Images](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#batch-resize-images): Resize images using several methods.
- - [Resize Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#resize-image): Resize the current image either by exact resolution or percentage.
- - [Upscale Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#upscale-image): Upscale the current image using [R-ESRGAN](https://github.com/xinntao/Real-ESRGAN).
- - [Crop Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#crop-image): Crop the current image to a square or freeform ratio.
- - [Expand Image](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#expand-image): Expand an image to a square ratio instead of cropping.
+**📷 Image Tools**
+- [`Batch Resize Images`](#batch-resize-images) - Resize all images using different methods and conditions.
+- [`Resize Image`](#resize-image) - Resize the current image by exact resolution or percentage.
+- [`Batch Crop Images`](#batch-crop-images) - Crop all images to a specified resolution.
+- [`Crop Image`](#crop-image) - Crop an image or GIF using various methods and tools.
+- [`Batch Upscale`](#upscale-image) - Upscale images using models like R-ESRGAN.
+- [`Upscale Image`](#upscale-image) - Upscale an image using models like R-ESRGAN.
+- [`Find Duplicate Files`](#find-duplicate-files) - Identify and separate duplicate files.
+- [`Expand`](#expand) - Expand images to square ratio for simple backgrounds.
+- [`Edit Image Panel`](#edit-image-panel) - Adjust image properties like brightness, contrast, etc.
 
- **📦Other Tools**
- - [Find Duplicate Files](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#find-duplicate-files): Find and separate any duplicate files into a folder.
- - [Rename and Convert Pairs](https://github.com/Nenotriple/img-txt_viewer/wiki/Tools/#rename-and-convert-pairs): Automatically rename files using a neat and tidy formatting.
+**📦 Other Tools**
+- [`Batch Rename/Convert`](#batch-renameconvert) - Rename and convert images sequentially with padded zeros.
+- [`Thumbnail Panel`](#thumbnail-panel) - Display thumbnails for quick navigation.
+- [`Auto-Save`](#auto-save) - Save text automatically when switching pairs.
+- [`Image-Grid`](#image-grid) - Open the Image-Grid view.
 
 
 ---
 
-<br>
 
-## ✂️Shortcuts
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+
+
+# ✂️Shortcuts
+
 
 ### ALT+LEFT/RIGHT
+#### *(Navigate between img-txt pairs)*
 
 With the primary text box in focus, press `ALT+LEFT` or `ALT+RIGHT` to move between img-txt pairs.
 
-`ALT+LEFT` Moves back to the previous image.
+- `ALT+LEFT` moves back to the previous image.
+- `ALT+RIGHT` moves forward to the next image.
 
-`ALT+RIGHT` Moves forward to the next image.
 
 ---
+
+
 ### SHIFT+DEL
+#### *(Delete the current pair)*
 
 Press `SHIFT+DEL` to move the displayed image and text file to a trash folder.
 
-The trash folder is created in the selected directory.
+- The trash folder is created in the same directory as the image file.
+- When closing the app, you'll be asked if you want to permanently delete the trash folder.
+- Also available via the `Tools` menu and the image right-click context menu.
+- If the trash folder already contains a file with the same name, you will be prompted to overwrite it or cancel the operation.
 
-When closing the app, you'll be asked if you want to permanently delete the trash folder.
-
-Also available via the Tools menu and the image right-click context menu.
 
 ---
+
+
 ### ALT
+#### *(Cycle through autocomplete suggestions)*
 
-With the primary text box in focus, press `LEFT-ALT` or `RIGHT-ALT` to move the autocomplete selector left or right.
+With the primary text box in focus, press `LEFT ALT` or `RIGHT ALT` to move the autocomplete selector left or right.
+
 
 ---
+
+
 ### TAB
+#### *(Insert the selected autocomplete tag)*
 
 With the primary text box in focus, press `TAB` to insert the selected autocomplete tag.
 
+
 ---
+
+
 ### CTRL+S
+#### *(Save the current text file)*
 
 With the primary text box in focus, press `CTRL+S` to save the text to the paired text file.
 
-'Saving' a blank text file will delete it.
+- If the text box is blank, the paired text file will be deleted if `Auto-Delete Blank Files` is enabled.
+- If the paired text file does not exist, it will be created.
+- Also available via the `Save` button.
 
-Also available via the `Save` button.
 
 ---
+
+
 ### CTRL+E
+#### *(Jump to the next empty text file)*
 
 With the primary text box in focus, press `CTRL+E` to jump to the next empty text file from the current index position.
 
-Also available via the index entry right-click context menu.
+- Also available via the index entry right-click context menu.
+
 
 ---
+
+
 ### CTRL+R
+#### *(Jump to a random img-txt pair)*
 
 With the primary text box in focus, press `CTRL+R` to jump to a random img-txt pair.
 
-Also available via the index entry right-click context menu.
+- Also available via the index entry right-click context menu.
+
 
 ---
+
+
 ### CTRL+F
+#### *(Highlight all duplicate words)*
 
 With the primary text box in focus, press `CTRL+F` to highlight any duplicate words.
 
-All matching words will be highlighted with the same color, but colors are randomized each time the hotkey is pressed.
+- All matching words will be highlighted with the same color, but colors are randomized each time the hotkey is pressed.
+- This matches any duplicate string of text (minimum of 3 characters) and not just tags or words.
+- Words shorter than 3 characters or words that appear only once will not be highlighted.
+- Example text: "this cute **dog**, happy **dog**gy, small **dog**"
+- Also available via the primary text box right-click context menu.
 
-This matches any duplicate string of text (minimum of 3 characters) and not just tags or words.
-
-Example text: "this cute **dog**, happy **dog**gy, small **dog**"
-
-Also available via the primary text box right-click context menu.
 
 ---
+
+
 ### CTRL+Z / CTRL+Y
+#### *(Undo/Redo)*
 
 With the primary text box in focus, press `CTRL+Z` to undo the last action or `CTRL+Y` to redo the last undo.
 
-*(Limited to keyboard and autocomplete actions)*
+- Limited to keyboard and autocomplete actions.
+- Also available via the primary text box right-click context menu.
 
-Also available via the primary text box right-click context menu.
 
 ---
+
+
+### CTRL+W
+#### *(Close the app)*
+
+Press `CTRL+W` to immediately close the app.
+
+---
+
+
+### F1 (Popup Zoom)
+#### *(toggle zoom popup)*
+
+The Popup Zoom feature allows you to create a small popup window beside the mouse that displays a zoomed view of the image underneath.
+
+#### Shortcuts:
+- **F1**: Press `F1` to toggle the zoom popup.
+- **Mouse Wheel**: Scroll to adjust the zoom factor or popup size.
+  - Hold `Shift` while scrolling to adjust the popup size.
+
+
+---
+
+
+### F2
+#### *(Open the Image-Grid view)*
+
+With the primary text box in focus, press `F2` to open the Image-Grid view.
+
+- See the [Image-Grid](#image-grid) section for more information.
+
+
+---
+
+
+### F4
+#### *(Open the current image in your default editor)*
+
+Once you have set your default image editor, you can open the current image in it by pressing `F4` with the image in focus.
+
+- **Set Default Image Editor:**
+  - Open the application.
+  - Navigate to the `Options` menu.
+  - Select `Set Default Image Editor`.
+  - Choose the executable file of your preferred image editor.
+- **Tips:**
+  - Ensure that the path to the image editor is correctly set to avoid any issues when opening images.
+  - You can change the default image editor at any time by repeating the steps above.
+
+
+---
+
+
 ### F5
+#### *(Open Batch Tag Edit)*
 
-With the primary text box in focus, press `F5` to refresh the displayed text file.
+With the primary text box in focus, press `F5` to open Batch Tag Edit.
 
-It's useful when you've made edits outside the app.
+- See the [Batch Tag Edit](#batch-tag-edit) section for more information.
 
-Also available via the primary text box right-click context menu.
 
 ---
+
+
 ### Middle-click
+#### *(Delete a tag)*
 
-With the mouse over a tag in the primary text box, press the `Middle-Click` mouse button to delete the entire tag.
+- **Usage:**
+  - **Hover Over the Tag**: Move your mouse cursor over the tag you want to delete.
+  - **Middle-Click**: Press the middle mouse button to delete the entire tag.
+- **Tips:**
+  - The entire comma-separated value will be deleted.
+  - Ensure that the text cleaning feature is enabled for the deletion to work.
 
-The entire comma separated value will be deleted.
 
----
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+<!--####################################################################################################-->
 
-<br>
 
-## 📜Text Tools
+# 📜Text Tools
+
 
 ### Search and Replace
+#### *(Find and replace text across all text files)*
 
-Use this tool to search for a string of text across all text files in the selected directory.
+Use this tool to search for a string of text across all text files in the selected directory. If a match is found, it will be replaced exactly with the given text.
 
-If a match is found, it will be replaced exactly with the given text.
+- **Usage:**
+  - Search for: `the big brown dog`
+  - Replace with: `the big red dog`
+- **Tips:**
+  - Ensure that the search string is entered exactly as it appears in the text files.
+  - Use the `Regex` option for advanced search patterns using regular expressions.
+  - If a filter is applied, only text files that match the filter will be affected.
+  - The `Undo` button can revert the last search and replace action if needed.
 
-Example:
+> **Note:**
+> - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
+> - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
-Search for: `the big brown dog`
-
-Replace with: `the big red dog`
-
-This will replace all instances of `the big brown dog` with `the big red dog`.
-
- - **Undo**
-   - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
-   - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 ---
+
+
 ### Prefix
+#### *(Insert text at the start of all text files)*
 
-Use this tool to prefix all text files in the selected directory with the entered text.
+Use this tool to prefix all text files in the selected directory with the entered text. This means that the entered text will appear at the start of each text file.
 
-This means that the entered text will appear at the start of each text file.
+- **Usage:**
+  - Enter the text you want to insert at the start of all text files.
+  - Press the `Go!` button or hit `Enter` to apply the prefix.
+- **Tips:**
+  - Ensure the text you want to prefix is entered exactly as you want it to appear.
+  - If a filter is applied, only text files that match the filter will be affected.
+  - The `Undo` button can revert the last prefix action if needed.
 
- - **Undo**
-   - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
-   - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 ---
+
+
 ### Append
+#### *(Insert text at the end of all text files)*
 
-Use this tool to append all text files in the selected directory with the entered text.
+Use this tool to append all text files in the selected directory with the entered text. This means that the entered text will appear at the end of each text file.
 
-This means that the entered text will appear at the end of each text file.
+- **Usage:**
+  - Enter the text you want to insert at the end of all text files.
+  - Press the `Go!` button or hit `Enter` to apply the append.
+- **Tips:**
+  - Ensure the text you want to append is entered exactly as you want it to appear.
+  - If a filter is applied, only text files that match the filter will be affected.
+  - The `Undo` button can revert the last append action if needed.
 
- - **Undo**
-   - When using `Search and Replace`, `Prefix`, or `Append`, a backup of the text files will be made and saved to the working directory before making any changes.
-   - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 ---
+
+
+### AutoTag
+#### *(Automatically tag images using ONNX vision models)*
+
+Use this tool to automatically analyze images and generate tags based on the ONNX vision model.
+
+- **Usage:**
+  - Select the image you want to tag.
+  - Open the AutoTag tool from the toolbar below the text box or by the image right-click context menu.
+- **Tips:**
+  - Ensure that the ONNX models are placed in the `onnx_models` directory.
+  - The default model used is `wd-v1-4-vit-tagger-v2`, but you can add additional models from https://huggingface.co/SmilingWolf
+  - Place models in subfolders within the `onnx_models` directory. Each model subfolder should contain a `model.onnx` file and a `selected_tags.csv` file.
+  - Restart the program to load new models.
+
+Example directory structure for ONNX models:
+```plaintext
+img-txt_viewer/
+  └── onnx_models/
+      └── wd-v1-4-moat-tagger-v2/
+          ├── model.onnx
+          └── selected_tags.csv
+```
+
+
+---
+
+
 ### Filter
+#### *(Filter pairs based on text, missing text files, and more)*
 
-This tool will filter all img-txt pairs based on the provided text.
+Use this tool to filter img-txt pairs based on specific criteria.
 
-Enter any string of text to display only img-txt pairs containing that text.
+- **Usage:**
+  - Enter any string of text to display only pairs containing that text.
+  - **Example Inputs:**
+    - `dog` *(shows only pairs containing "dog")*
+    - `!dog` *(excludes pairs containing "dog")*
+    - `!dog + cat` *(excludes "dog" pairs, includes "cat" pairs)*
 
+- **Tips:**
+  - Use ` + ` to include multiple strings or tags.
+  - Use `!` before text to exclude pairs containing that text.
+  - Enable `Regex` for regular expression filtering.
+  - Check `Empty` to show only empty text files or images without a text pair.
+  - Press `Go!` or hit `Enter` to apply the filter.
+  - Press `Clear` to remove filters.
 
-Use ` + ` to include multiple strings when filtering. *(Note the spaces!)*
-
-Use `!` before the text to exclude any pairs containing that text.
-
-Examples:
-
-`dog` (shows only pairs containing the text dog)
-
-`!dog` (removes all pairs containing the text dog)
-
-`!dog + cat` (remove dog pairs, display cat pairs)
 
 ---
+
+
 ### Highlight
+#### *(Always highlight specific text)*
 
-Enter the text you want to highlight each time you move to a new img-txt pair.
+Specify text to highlight when moving to a new img-txt pair.
 
-Use ` + ` to highlight multiple strings of text.
+- **Example Inputs:**
+  - `dog` *(highlights "dog")*
+  - `dog + cat` *(highlights both "dog" and "cat")*
 
-Example: `dog + cat`
+- **Tips:**
+  - Use ` + ` to include multiple strings or tags.
+  - Enable `Regex` for regular expression matching.
+  - Press `Go!` or hit `Enter` to apply highlighting.
+  - Press `Clear` to remove highlights.
+
 
 ---
+
+
+### Font Settings
+#### *(Adjust the font size and line height)*
+
+Customize text appearance by adjusting font size and line height.
+
+- **Usage:**
+  - Navigate to the **Font** tab.
+  - Use sliders or input fields to adjust settings.
+  - Changes apply in real-time.
+
+
+---
+
+
 ### My Tags
+#### *(Add your custom tags for autocomplete suggestions)*
 
-Use this text box to quickly edit the `my_tags.csv` file, allowing you to easily add tags to the autocomplete dictionary.
+Quickly edit the `my_tags.csv` file to add custom tags to the autocomplete dictionary.
 
- - Tags near the top of the list have a higher priority than lower tags.
- - Start any line with `###` to create a comment.
- - Save and Refresh:
-   - Save: Commit your changes to the `my_tags.csv` file.
-   - Refresh: Refresh the loaded autocomplete dictionary with your saved changes, or refresh the text box if you've made changes outside the app.
-     - Always save first, then refresh to fully commit your changes and update autocomplete.
+- **Usage:**
+  - Open the **MyTags** tab.
+  - Add or modify tags in the list.
+  - Save changes to refresh autocomplete.
 
----
-### Batch Tag Delete
+- **Features:**
+  - **Add Tags:** Enter a tag and press `Add` or `Enter`.
+  - **Edit Tags:** Select a tag, click `Edit`, modify it, and press `Enter`.
+  - **Remove Tags:** Select tags and click `Remove`.
+  - **Prefix/Append Tags:** Insert a tag at the start or end of the text box.
+  - **Move Tags:** Use `Move Up` or `Move Down` to change priority.
+  - **Context Menu:** Right-click a tag for quick actions.
+  - **Save Tags:** Click `Save Tags` to update `my_tags.csv`.
+  - **Use MyTags:** Toggle the checkbox to enable custom tags.
 
-Via the `Tools Menu`.
+- **Tips:**
+  - Access `my_tags.csv` via `Options` > `Open MyTags File...`.
+  - Prioritize important tags by moving them to the top.
+  - Regularly save and refresh to update suggestions.
 
-This stand-alone tool allows you to view all tags (comma separated values) from all text files in the selected folder.
-
-Tags are sorted by occurrence but can also be sorted alphabetically using the `Change Sort` button.
-
-Left-Click a tag to delete it from all text files.
-
-Press `Delete <` to open a dialog allowing you to delete all tags with an occurrence less than or equal to the value you input.
-
-Select multiple tags using the checkbutton to the right of a tag, then press `Delete Selected` to delete all selected tags.
-
-Right-click a checkbutton to select all.
-
-You can filter tags using the text box, tags are matched using fuzzy search.
-
- - **Undo**
-   - When opening or choosing a directory, Batch Tag Delete creates backups of all text files.
-   - Backups are not updated after making changes, meaning `Undo All` restores all changes made.
 
 ---
+
+
+### Stats
+#### *(Display various file stats)*
+
+Display statistics about the current datasets images and text contents.
+
+- **Usage:**
+  - Navigate to the **Stats** tab.
+  - Click `Refresh` to update statistics.
+  - Enable `Process Image Stats` to include image data.
+  - Enable `Truncate Captions` to limit caption length if needed.
+
+Calculated statistics include:
+- **File Summary**
+  - Total Files
+  - Total Text Filesize
+  - Total Image Filesize
+  - Total Filesize
+
+- **Text Statistics**
+  - Total Characters
+  - Total Words
+  - Word Page Count
+  - Total Captions
+  - Total Sentences
+  - Total Paragraphs
+  - Unique Words
+
+- **Average Text Statistics**
+  - Average Characters per File
+  - Average Words per File
+  - Average Captions per File
+  - Average Caption Length
+  - Average Word Length
+  - Median Word Length
+  - Average Sentence Length
+
+- **Additional Text Statistics**
+  - Type-Token Ratio
+  - Word Length Standard Deviation
+  - Sentence Length Standard Deviation
+
+- **Image Information**
+  - Image File Formats
+  - Square Images
+  - Portrait Images
+  - Landscape Images
+  - Average PPI for All Images
+  - Average Image Width
+  - Average Image Height
+
+- **Other Statistics**
+  - Image Resolutions
+  - Image Aspect Ratios
+  - Top 5 Files by Word Count
+  - Top 5 Files by Character Count
+  - Top 5 Files by Caption Count
+  - Top 5 Longest Words
+  - Top 50 Most Common Words
+  - Character Occurrence
+  - Unique Captions
+
+---
+
+
+### Batch Tag Edit
+#### *(Edit and manage tags with a user-friendly interface)*
+
+Use the Batch Tag Edit tool to edit and manage tags across all files.
+
+- **Features:**
+  - **Tag List:** View all unique tags.
+  - **Info Display:** See counts of total, visible, selected tags, pending deletions, and edits.
+  - **Sort Tags:** Sort by "Frequency," "Name," or "Length."
+  - **Filter Tags:** Use conditions like `Tag`, `!Tag`, `==`, `!=`, `<`, `>`.
+  - **Selection Shortcuts:** Use "All," "Invert," "Clear," "Revert Sel," "Revert All," "Copy."
+  - **Tag Editing:** Right-click selected tags to edit or delete.
+  - **Save Changes:** Click to apply edits.
+  - **Help:** Click "?" for help messages.
+  - **Shortcuts:** `F5` to close, `Ctrl+C` to copy tags.
+
+- **Usage Tips:**
+  - Filter and sort to manage specific tags.
+  - Apply edits to multiple tags simultaneously.
+  - Review pending changes before saving.
+  - Use revert options before saving to undo changes.
+
+
+---
+
+
+### Create Wildcard From Captions
+#### *(Combine all captions into one text file)*
+
+Combine all image captions into a single file.
+
+- **Usage:**
+  - Select the directory with img-txt pairs.
+  - Go to `Tools` > `Batch Operations` > `Create Wildcard From Captions...`.
+  - Captions are saved as `combined_captions.txt` in the directory.
+
+
+---
+
+
 ### Cleanup Text
+#### *(Fix typos across all text files)*
 
-Via the `Tools Menu`.
+Clean text files to fix issues like duplicate tags and extra spaces.
 
-This operation will clean all text files from typos like: duplicate tags, extra commas, extra spaces, trailing commas and spaces, commas without spaces, and more.
+- **Usage:**
+  - Open `Tools` > `Batch Operations` > `Cleanup All Text Files...`
+  - Confirm to proceed when prompted.
 
-This is also performed whenever saving text and the option `Cleaning Text on Save` is enabled.
-So if you write all your tags with the app and the option enabled, it won't do anything.
+- **Tips:**
+  - Enable `Clean-Text` to auto-clean when saving.
+  - Regular cleaning maintains readability.
 
-Example Cleanup:
+- **Example:**
+  - Before: `dog,, ,dog,solo,  ,happy  ,,`
+  - After: `dog, solo, happy`
 
-From: ` ,dog,solo,  ,happy  ,,`
+- **Operations Include:**
+  - Removing duplicates.
+  - Fixing punctuation and spacing.
+  - Trimming leading/trailing commas and spaces.
+  - Adding spaces after commas.
 
-To: `dog, solo, happy`
-
- - Full list of cleanup operations:
-   - Remove duplicate tags:
-     - Input: `apple apple banana banana`, Output: `apple banana`
-   - Replace a period followed by a space with a comma and a space:
-     - Input: `Hello. World.`, Output: `Hello, World`
-   - Replace one or more spaces surrounded by optional commas with a single comma:
-     - Input: `Hello , World`, Output: `Hello,World`
-   - Replace multiple spaces with a single space:
-     - Input: `Hello   World`, Output: `Hello World`
-   - Replace multiple commas with a single comma:
-     - Input: `Hello,,,World`, Output: `Hello,World`
-   - Replace multiple backslashes with a single backslash:
-     - Input: `Hello \\(World\)`, Output: `Hello \(World\)`
-   - Remove removes leading and trailing commas from the end of the text:
-     - Input: `,Hello,World,`, Output: `Hello,World`
-   - Remove removes leading and trailing spaces from the end of the text:
-     - Input: ` Hello World `, Output: `Hello World`
-   - Add a space after a comma if it’s not already there:
-     - Input: `Hello,World`, Output: `Hello, World`
 
 ---
 
-<br>
 
-## 📷Image Tools
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+
+
+# 📷Image Tools
+
 
 ### Batch Resize Images
+#### *(Resize all images using various methods and conditions)*
 
-Via the `Tools Menu`.
+Use this tool to resize all images in a folder according to your needs.
 
-This stand-alone tool allows you to resize all images in a folder using various methods and conditions.
+- **Access:** Via `Tools` > `Batch Operations` > `Batch Resize Images`.
 
-Supported Filetypes: `jpg`, `jpeg`, `png`, `webp`, `bmp`, `tif`, `tiff`
+- **Supported File Types:** `jpg`, `jpeg`, `png`, `webp`, `bmp`, `tif`, `tiff`.
 
- - Resize To:
-   - *Resize to Resolution*: Resize to a specific width and height, ignoring aspect ratio.
-   - *Resize to Percentage*: Resize the image by a percent scale.
-   - *Resize to Width*: Target the image width and resize it.
-   - *Resize to Height*: Target the image height and resize it.
-   - *Resize to Shorter Side*: Resize the shorter side of the image.
-   - *Resize to Longer Side*: Resize the longer side of the image.
+- **Resize Options:**
+  - **Resize To:**
+    - *Resolution:* Resize to specific width and height (ignoring aspect ratio).
+    - *Percentage:* Resize images by a percentage scale.
+    - *Width:* Resize images to a specific width while preserving aspect ratio.
+    - *Height:* Resize images to a specific height while preserving aspect ratio.
+    - *Shorter Side:* Resize based on the shorter side while preserving aspect ratio.
+    - *Longer Side:* Resize based on the longer side while preserving aspect ratio.
 
- - Resize Condition:
-   - *Upscale and Downscale*: Resize the image to the new dimensions, regardless of whether they're larger or smaller than the original dimensions.
-   - *Upscale Only*: Resize the image if the new dimensions are larger than the original dimensions.
-   - *Downscale Only*: Resize the image if the new dimensions are smaller than the original dimensions.
+  - **Resize Condition:**
+    - *Upscale and Downscale:* Resize regardless of original size.
+    - *Upscale Only:* Resize only if the new dimensions are larger.
+    - *Downscale Only:* Resize only if the new dimensions are smaller.
 
- - Filetype:
-   - Select 'AUTO' to output with the same filetype as the input image.
-   - Alternatively, choose a specific filetype (JPG, PNG, or WEBP) to force all images to be saved with the chosen type.
-   - JPG and WEBP are always saved with the highest quality possible.
+- **Quality Settings:**
+  - Control output quality for JPG and WEBP images.
+  - Higher values yield better quality but larger file sizes.
+  - Ignored for PNG images (always lossless).
 
- - Use Output Folder:
-   - If enabled, a folder `Resize Output` will be created, and the resized images will output there.
-   - If disabled, the resized images will output to the selected directory.
+- **File Type Conversion:**
+  - Choose `AUTO` to keep original file types.
+  - Select JPG, PNG, or WEBP to convert images.
 
- - Overwrite Files:
-   - if enabled, images will be overwritten when a filename conflict occurs.
-   - if disabled, conflicting files will have '_#' appended to the filename.
+- **Output Settings:**
+  - **Use Output Folder:** Save resized images to a `Resize Output` folder.
+  - **Overwrite Files:** Decide whether to overwrite existing files.
+  - **Save PNG Info:** Preserve PNG metadata when resizing or converting.
+
+- **Usage Steps:**
+  1. Open the tool via the menu.
+  2. Select the directory containing images.
+  3. Configure resize options and settings.
+  4. Click `Resize` to start the process.
+
+- **Tips:**
+  - Use valid input values to avoid errors.
+  - Click the `?` button for detailed help.
+
 
 ---
+
+
 ### Resize Image
+#### *(Resize the current image by exact resolution or percentage)*
 
-Via the `Tools Menu` or the `image right-click context menu`.
+Adjust the size of the currently displayed image.
 
-Resize the currently displayed image using an exact resolution or by a percent scale.
+- **Access:** Via `Tools` menu or image right-click context menu.
 
-Lock the aspect ratio to easily edit the width or height values without squishing or stretching the image.
+- **Resize Modes:**
+  - **Pixels:** Specify exact width and height.
+  - **Percentage:** Scale the image by a percentage.
 
-Unlock the aspect ratio to allow entering a value that squishes or stretches the image.
+- **Aspect Ratio:**
+  - **Locked:** Maintain original aspect ratio.
+  - **Unlocked:** Adjust width and height independently.
 
-For JPG and WEBP, you can adjust the output quality from 10%, to 100%.
+- **Quality and File Type:**
+  - Adjust quality for JPG and WEBP formats.
+  - Choose output file type: JPG, PNG, or WEBP.
 
-You can choose between the following resize methods: `Lanczos`, `Nearest`, `Bicubic`, `Hamming`, `Bilinear`, and `Box`. Lanczos is the recommended method.
+- **Resize Methods:**
+  - Select from methods like Lanczos (recommended), Bicubic, Nearest, etc.
 
-As you adjust the various settings, you can see the new dimensions and image size update in real time.
+- **Usage Tips:**
+  - Right-click width or height fields to reset values.
+  - Decide whether to overwrite the original file or save a new one.
+  - Real-time updates show new dimensions and estimated size.
 
----
-### Upscale Image
-
-Via the `Tools Menu` or the `image right-click context menu`.
-
-Upscale the currently displayed image using [R-ESRGAN](https://github.com/xinntao/Real-ESRGAN)
-
- - Upscale Model:
-   - realesr-animevideov3-x4 (default)
-   - RealESRGAN_General_x4_v3
-   - realesrgan-x4plus
-   - realesrgan-x4plus-anime
-
- - Upscale Factor: 1x, 2x, 3x, 4x
-
- The current size and new size are displayed in the UI after selecting an Upscale Factor.
 
 ---
+
+
+### Batch Crop Images
+#### *(Crop all images to a specified resolution)*
+
+Crop and resize multiple images to a specific resolution.
+
+- **Access:** Via `Tools` > `Batch Operations` > `Batch Crop Images`.
+
+- **Usage Steps:**
+  1. Enter the desired width and height.
+  2. Choose a crop anchor point (e.g., Center, North-West).
+  3. Click `Crop` to begin processing.
+
+- **Anchor Points:**
+  - Determine which part of the image is kept when cropping.
+  - Options include Center, Corners, and Sides.
+
+- **Tips:**
+  - Cropped images are saved in a `cropped_images` folder.
+  - Filenames include the new resolution (e.g., `image_800x600.jpg`).
+  - Images smaller than the target resolution are resized before cropping.
+
+
+---
+
+
 ### Crop Image
+#### *(Crop an image or GIF using various methods and tools)*
 
-Via the `Tools Menu` or the `image right-click context menu`.
+Use the **CropUI** tool to precisely crop the current image or GIF.
 
-Crop the currently displayed image in a pop-up window.
+- **Access:** Via `Tools` menu or image right-click context menu.
 
- - Drag with the mouse to define the area that will be cropped, and then press `Space` or use the `Right-Click Context Menu` to save the crop.
- - Click anywhere outside the crop area to clear the rectangle.
- - Double-Click to quickly create a 512x512, or 1024x1024 crop rectangle. (Automatic based on image size)
- - Enable `Freeform Crop` from the `Right-Click Context Menu` to define a non-square rectangle.
- - Each crop will have `_crop##` appended to the filename.
-   - Saving multiple crops of the same image will increment the filename like this: `_crop01`, `_crop02`, etc.
+- **Features:**
+  - **Selection Modes:**
+    - *Free Selection:* Click and drag to create a custom selection.
+    - *Fixed Aspect Ratio:* Maintain a specific aspect ratio.
+    - *Fixed Dimensions:* Set exact width and height.
+  - **Adjustments:**
+    - Move and resize selection using mouse or keyboard.
+    - Use guidelines (Rule of Thirds, Center Lines) for composition.
+  - **Image Transformations:**
+    - Rotate or flip the image as needed.
+  - **GIF Support:**
+    - Extract and navigate frames for cropping.
 
----
-### Expand Image
+- **Usage Tips:**
+  - Double-click the image to select the entire area.
+  - Save cropped images as new files or overwrite originals.
+  - Access the **Help** menu for detailed instructions.
 
-Via the `Tools Menu` or the `image right-click context menu`.
-
-Expand the currently displayed image to a square resolution without cropping.
-
-This tool works by expanding the shorter side to a square resolution divisible by 8 and stretching the pixels around the long side to fill the space.
-
- - For example:
-   - A portrait image would expand like this: input=`||`, output=`| |`
-   - A portrait image would expand like this: input=`| |`, output=`||`
-
-After expanding, a new image will be saved in the same format and directory as the original, with `_ex` appended to the filename.
-
-This tool works great for images with solid or very smooth gradient backgrounds. It's not intended to be useful for images without simple backgrounds.
 
 ---
 
-<br>
 
-## 📦Other Tools
+### Upscale Image
+#### *(Upscale images using models like R-ESRGAN, AnimeSharp-4x, and UltraSharp-4x)*
+
+Enhance image resolution using upscaling models.
+
+- **Access:** Via `Tools` menu or image right-click context menu.
+
+- **Upscale Models:**
+  - Choose from models like `realesrgan-x4plus`, `AnimeSharp-4x`, etc.
+
+- **Settings:**
+  - **Upscale Factor:** From 0.25x to 8.00x (default 2.00x).
+  - **Upscale Strength:** Blend between original and upscaled image (0% to 100%).
+
+- **Usage Steps:**
+  1. Open the Upscale tool.
+  2. Select the desired model.
+  3. Adjust the upscale factor and strength.
+  4. Click `Upscale` to start.
+
+- **Batch Mode:**
+  - Upscale multiple images at once.
+  - Choose input and output folders.
+
+- **Tips:**
+  - Add additional models to the `ncnn_models` folder.
+  - Models should be in NCNN format (`.bin` and `.param` files).
+  - Upscaling may take time depending on image size and model.
+
+
+---
+
 
 ### Find Duplicate Files
+#### *(Identify and manage duplicate files)*
 
-Via the `Tools Menu`.
+Scan folders to find and handle duplicate files.
 
-This stand-alone tool allows you to find all duplicate files in a folder, or subfolder* and move them out for easy sorting.
-It works by generating and comparing a hash value for each image. You can use either `MD5`, or `SHA-256`. MD5 is faster and generally shouldn't result in false positive detections *(99.9% of the time, it's fine)*. SHA-256 is slower but should be much more resistant to false positives.
+- **Access:** Via `Tools` > `Batch Operations` > `Find Duplicate Files`.
 
- - Duplicate files will be moved to a `_Duplicate__Files` folder within the scanned directory.
- - Single or Both:
-   - Single: Choosing this option will move *all but one* of the found duplicates to the `_Duplicate__Files` folder.
-   - Both: Choosing this option will move *all* of the found duplicates to the `_Duplicate__Files` folder.
- - Images or All Files:
-   - Images: Choosing this option will only check image files for duplicate matches, ignoring other files.
-   - All Files: Choosing this option will check all files for duplicate matches.
- - Recursive*:
-   - Enable this option to scan subfolders.
-   - NOTE: This only compares files within the same subfolder, not across all scanned folders.
- - Set Max Scan Size:
-   - Use this option to limit the maximum size of scanned files, ignoring files that are larger. (Default=2048 MB)
- - Set Filetypes to Scan:
-   - Use this option to limit the scanned files to only those listed, ignoring everything else.
+- **Options:**
+  - **Hash Algorithms:** Choose MD5 (faster) or SHA-256 (more accurate).
+  - **Duplicate Handling:**
+    - *Single:* Keep one copy, move others to `_Duplicate__Files`.
+    - *Both:* Move all duplicates to `_Duplicate__Files`.
+  - **Scanning Mode:**
+    - *Images:* Scan image files.
+      - Option to move accompanying text files.
+    - *All Files:* Scan all file types.
+  - **Recursive Scanning:** Include subfolders.
+  - **Max Scan Size:** Set a size limit for files to scan.
+  - **File Types:** Specify which file types to include.
 
- - **Undo**
-   - Using undo will restore all moved images back to their original file paths.
+- **Additional Actions:**
+  - **Undo:** Restore moved duplicates.
+  - **Move Duplicates Upfront:** Move duplicates to root for easy management.
+  - **Delete Duplicates:** Permanently delete duplicates in `_Duplicate__Files`.
 
----
-### Rename and Convert Pairs
-
-Via the `Tools Menu`.
-
-This will rename and convert all images and text* files in the selected directory. **(Only rename text files)*
-
-Files are saved to a `Renamed Output` folder, nothing is overwritten.
-
-Images are converted to `JPG` type (except for `GIF` files), and then each img-txt pair is renamed in sequential order using padded zeros to ensure 5 characters.
-
-Example input pair: `aH15520.jpg`, `AH15520.txt`
-
-Example output pair: `00001.jpg`, `00001.txt`
 
 ---
+
+
+### Expand
+#### *(Expand images to a square ratio)*
+
+Expand the current image to a square aspect ratio.
+
+- **Access:** Via `Tools` menu or image right-click context menu.
+
+- **Functionality:**
+  - Expands the shorter side to match the longer side.
+  - Ideal for images with simple backgrounds.
+
+- **Output:**
+  - Saves a new image with `_ex` appended to the filename.
+  - Copies associated text files with `_ex` appended.
+
+- **Output:**
+  - A portrait image would expand like this: *input=*`|-|`, *output=*`|--|`
+  - A landscape image would expand like this: *input=*`|---|`, *output=*`|--|`
+
+
+---
+
+
+### Edit Image Panel
+#### *(Adjust image properties like brightness, contrast, etc.)*
+
+Fine-tune image appearance by adjusting various properties.
+
+- **Access:** Via the image editing options.
+
+- **Adjustable Properties:**
+  - `Brightness`, `Contrast`, `AutoContrast`
+  - `Highlights`, `Shadows`
+  - `Saturation`, `Sharpness`
+  - `Hue`, `Color Temperature`
+
+- **Adjustment Controls:**
+  - Use sliders ranging from -100 to 100.
+  - **Cumulative Edit:** Apply edits cumulatively when enabled.
+  - **Revert Button:** Cancel changes and refresh the image.
+    - *Right-click* to reset all adjustments.
+
+- **Additional Parameters:**
+  - **Highlights and Shadows:**
+    - *Threshold:* Adjusts affected pixels.
+    - *Blur Radius:* Controls smoothness.
+  - **Sharpness:**
+    - *Boost:* Increases sharpening effect.
+
+- **Usage Tips:**
+  - Some adjustments require the image to be in RGB mode.
+  - Decide whether to overwrite the original image when saving.
+
+
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+<!--####################################################################################################-->
+
+
+# 📦Other Tools
+
+### Batch Rename/Convert
+#### *(Rename and convert images sequentially with padded zeros)*
+
+Rename and optionally convert images in bulk.
+
+- **Access:** Via `Tools` > `Batch Operations` > `Batch Rename/Convert`.
+
+- **Functionality:**
+  - **Image Conversion:** Convert images to JPG format (except GIFs).
+    - Option to rename without converting.
+  - **Sequential Renaming:** Rename image-text pairs using padded zeros.
+
+- **Example:**
+  - **Before:** `aH15520.jpg`, `aH15520.txt`; `bH15521.png`, `bH15521.txt`
+  - **After:** `00001.jpg`, `00001.txt`; `00002.jpg`, `00002.txt`
+
+- **Output:**
+  - Files are saved to a `Renamed Output` folder to prevent overwriting.
+
+- **Tips:**
+  - Only text files are renamed, not converted.
+  - Ensure files are properly paired before renaming.
+
+
+---
+
+
+### Thumbnail Panel
+#### *(Display thumbnails for quick navigation)*
+
+View and navigate images using thumbnails.
+
+- **Features:**
+  - **Quick Navigation:** Click thumbnails to open images.
+  - **Context Menu:** Right-click for options like deleting or editing.
+  - **Thumbnail Size:** Adjust size for better visibility.
+
+- **Tips:**
+  - Use the thumbnail panel for efficient browsing.
+  - Customize thumbnail size to suit your preference.
+
+
+---
+
+
+### Auto-Save
+#### *(Save text automatically when switching pairs)*
+
+Automatically save text when certain actions occur.
+
+- **Triggers:**
+  - Switching between img-txt pairs.
+  - Changing the active directory.
+  - Closing the application.
+
+- **Features:**
+  - Works with `Clean-Text` option to tidy text before saving.
+
+
+---
+
+
+### Image-Grid
+#### *(Open the Image-Grid view)*
+
+Browse images in a grid layout for easy selection.
+
+- **Access:** Press `F2` or via the menu.
+
+- **Features:**
+  - **Thumbnail Size:** Adjust using the slider.
+  - **Auto-Close:** Automatically close after selecting an image.
+  - **Filtering:**
+    - Show all images, only paired, or only unpaired.
+  - **Extra Filtering:**
+    - Filter by resolution, aspect ratio, file size, filename, file type, or tags.
+  - **Load More:** Load additional images if not all are displayed.
+
+- **Tips:**
+  - **Navigation:** Click and drag the title bar to move the window.
+  - **Closing:** Click the "X" or press `Escape`.
+  - **Image Info:** Hover to see details like filename and resolution.
+  - **Refresh:** Reload the grid after making changes.
+  - **Load All:** Be cautious as loading many images may be slow.
