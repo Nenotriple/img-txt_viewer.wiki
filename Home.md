@@ -8,92 +8,95 @@ img-txt_viewer comes with many tools that help ease the process of manually crea
 
 The following guide will provide an overview of the various tools and features available in the application, along with detailed instructions on how to use them effectively.
 
-If you have any questions, need further assistance, or anything else, please feel free to [create an issue](https://github.com/Nenotriple/img-txt_viewer/issues/new) in the repo.
+If you have any questions, need further assistance, or anything else, please feel free to [🚩create an issue](https://github.com/Nenotriple/img-txt_viewer/issues/new) in the repo.
+
+Repo link: https://github.com/Nenotriple/img-txt_viewer
+
+Check for updates: https://github.com/Nenotriple/img-txt_viewer/releases
+
+You can also find a copy of this guide in the [✨Wiki](https://github.com/Nenotriple/img-txt_viewer/wiki) section of the repo.
 
 
 # Index
 
-- **✂️ Shortcuts**
-  - [`ALT+LEFT/RIGHT`](#altleftright) - Quickly move between img-txt pairs.
-  - [`SHIFT+DEL`](#shiftdel) - Send the current pair to a local trash folder.
-  - [`ALT`](#alt) - Cycle through autocomplete suggestions.
-  - [`TAB`](#tab) - Insert the highlighted suggestion.
-  - [`CTRL+S`](#ctrls) - Save the current text file.
-  - [`CTRL+E`](#ctrle) - Jump to the next empty text file.
-  - [`CTRL+R`](#ctrlr) - Jump to a random img-txt pair.
-  - [`CTRL+F`](#ctrlf) - Highlight all duplicate words.
-  - [`CTRL+Z / CTRL+Y`](#ctrlz--ctrly) - Undo/Redo.
-  - [`CTRL+W`](#ctrlw) - Close the window.
-  - [`F1`](#f1-popup-zoom) - Toggle zoom popup.
-  - [`F2`](#f2) - Open the Image-Grid view.
-  - [`F4`](#f4) - Open the current image in your default editor.
-  - [`F5`](#f5) - Open Batch Tag Edit.
-  - [`Middle-click`](#middle-click) - Middle-click a tag to delete it.
-- **📜 Text Tools**
-  - [`Search and Replace`](#search-and-replace) - Find and replace text across all text files.
-  - [`Prefix`](#prefix) - Insert text at the start of all text files.
-  - [`Append`](#append) - Insert text at the end of all text files.
-  - [`AutoTag`](#autotag) - Automatically tag images using ONNX vision models.
-  - [`Filter`](#filter) - Filter pairs based on text, missing text files, and more.
-  - [`Highlight`](#highlight) - Always highlight specific text.
-  - [`Font`](#font) - Adjust the font size and line height.
-  - [`My Tags`](#my-tags) - Add your custom tags for autocomplete suggestions.
-  - [`Stats`](#stats) - Display various file stats.
-  - [`Batch Tag Edit`](#batch-tag-edit) - Edit and manage tags with a user-friendly interface.
-  - [`Create Wildcard From Captions`](#create-wildcard-from-captions) - Combine all captions into one text file.
-  - [`Cleanup Text`](#cleanup-text) - Fix typos across all text files.
-- **📷 Image Tools**
-  - [`Batch Resize Images`](#batch-resize-images) - Resize all images using different methods and conditions.
-  - [`Resize Image`](#resize-image) - Resize the current image by exact resolution or percentage.
-  - [`Batch Crop Images`](#batch-crop-images) - Crop all images to a specified resolution.
-  - [`Crop Image`](#crop-image) - Crop an image or GIF using various methods and tools.
-  - [`Batch Upscale`](#upscale-image) - Upscale an image using models like R-ESRGAN.
-  - [`Upscale Image`](#upscale-image) - Upscale an image using models like R-ESRGAN.
-  - [`Find Duplicate Files`](#find-duplicate-files) - Identify and separate duplicate files.
-  - [`Expand`](#expand) - Expand images to square ratio for simple backgrounds.
-  - [`Edit Image Panel`](#edit-image-panel) - Adjust image properties like brightness, contrast, etc.
-- **📦 Other Tools**
-  - [`Batch Rename/Convert`](#batch-renameconvert) - Rename and convert images sequentially with padded zeros.
-  - [`Image-Grid`](#image-grid) - Open the Image-Grid view.
-  - [`Thumbnail Panel`](#thumbnail-panel) - Display thumbnails for quick navigation.
-- **⚙️ Settings**
-  - [`Auto-Save`](#auto-save) - Save text automatically when switching pairs.
-  - [`Clean-Text`](#clean-text) - Automatically clean text files.
-  - [`Auto-Delete Blank Files`](#auto-delete-blank-files) - Automatically delete blank text files.
-  - [`Colored Suggestions`](#colored-suggestions) - Colorize autocomplete suggestions.
-  - [`Highlight Selection`](#highlight-selection) - Highlight matching selected text.
-  - [`Big Save Button`](#big-save-button) - Enlarge the save button.
-  - [`List View`](#list-view) - Display the text box tags in a list view.
-  - [`Always On Top`](#always-on-top) - Keep the app window on top of other windows.
-  - [`Toggle Zoom`](#toggle-zoom) - Toggle the zoom popup.
-  - [`Toggle Thumbnail Panel`](#toggle-thumbnail-panel) - Toggle the thumbnail panel.
-  - [`Toggle Edit Panel`](#toggle-edit-panel) - Toggle the edit panel.
-  - [`Vertical View`](#vertical-view) - Switch between horizontal and vertical view.
-  - [`Swap Image Text Side`](#swap-image-text-side) - Swap the image and text sides.
-  - [`Image Display Quality`](#image-display-quality) - Adjust image display quality.
-  - [`Loading Order`](#loading-order) - Set the order for loading images and text files.
-  - Autocomplete Settings:
-    - [`Dictionary`](#dictionary) - Choose the autocomplete dictionary.
-    - [`Threshold`](#threshold) - Set the autocomplete threshold.
-    - [`Quantity`](#quantity) - Set the number of autocomplete suggestions.
-    - [`Match Mode`](#match-mode) - Set the autocomplete match mode.
-  - [`Reset Settings`](#reset-settings) - Reset all settings to default.
-  - [`Open Settings File...`](#open-settings-file) - Open the settings file.
-  - [`Open Mytags File...`](#open-mytags-file) - Open the mytags file.
-
----
+- ✂️ [**Shortcuts**](#shortcuts)
+  - [ALT+LEFT/RIGHT](#altleftright) - Quickly move between img-txt pairs.
+  - [SHIFT+DEL](#shiftdel) - Send the current pair to a local trash folder.
+  - [ALT](#alt) - Cycle through autocomplete suggestions.
+  - [TAB](#tab) - Insert the highlighted suggestion.
+  - [CTRL+S](#ctrls) - Save the current text file.
+  - [CTRL+E](#ctrle) - Jump to the next empty text file.
+  - [CTRL+R](#ctrlr) - Jump to a random img-txt pair.
+  - [CTRL+F](#ctrlf) - Highlight all duplicate words.
+  - [CTRL+Z / CTRL+Y](#ctrlz--ctrly) - Undo/Redo.
+  - [CTRL+W](#ctrlw) - Close the window.
+  - [F1](#f1-popup-zoom) - Toggle zoom popup.
+  - [F2](#f2) - Open the Image-Grid view.
+  - [F4](#f4) - Open the current image in your default editor.
+  - [F5](#f5) - Open Batch Tag Edit.
+  - [Middle-click](#middle-click) - Delete a tag.
+- 📜 [**Text Tools**](#text-tools)
+  - [Search and Replace](#search-and-replace) - Find and replace text across all text files.
+  - [Prefix](#prefix) - Insert text at the start of all text files.
+  - [Append](#append) - Insert text at the end of all text files.
+  - [AutoTag](#autotag) - Automatically tag images using ONNX vision models.
+  - [Filter](#filter) - Filter pairs based on text, missing text files, and more.
+  - [Highlight](#highlight) - Always highlight specific text.
+  - [Font](#font) - Adjust the font size and line height.
+  - [My Tags](#my-tags) - Add your custom tags for autocomplete suggestions.
+  - [Stats](#stats) - Display various file stats.
+  - [Batch Tag Edit](#batch-tag-edit) - Edit and manage tags with a user-friendly interface.
+  - [Create Wildcard From Captions](#create-wildcard-from-captions) - Combine all captions into one text file.
+  - [Cleanup Text](#cleanup-text) - Fix typos across all text files.
+- 📷 [**Image Tools**](#image-tools)
+  - [Batch Resize Images](#batch-resize-images) - Resize all images using various methods and conditions.
+  - [Resize Image](#resize-image) - Resize the current image by exact resolution or percentage.
+  - [Batch Crop Images](#batch-crop-images) - Crop all images to a specified resolution.
+  - [Crop Image](#crop-image) - Crop an image or GIF using various methods and tools.
+  - [Upscale Image](#upscale-image) - Upscale image(s) using models like R-ESRGAN.
+  - [Find Duplicate Files](#find-duplicate-files) - Identify and manage duplicate files.
+  - [Expand](#expand) - Expand images to square ratio for simple backgrounds.
+  - [Edit Image Panel](#edit-image-panel) - Adjust image properties like brightness, contrast, etc.
+- 📦 [**Other Tools**](#other-tools)
+  - [Batch Rename/Convert](#batch-renameconvert) - Rename and convert images sequentially with padded zeros.
+  - [Image-Grid](#image-grid) - Browse images in a grid layout for easy selection.
+  - [Thumbnail Panel](#thumbnail-panel) - Display thumbnails for quick navigation.
+- ⚙️ [**Settings**](#settings)
+  - [Auto-Save](#auto-save) - Save text automatically when switching pairs.
+  - [Clean-Text](#clean-text) - Automatically clean text files when saving.
+  - [Auto-Delete Blank Files](#auto-delete-blank-files) - Automatically delete blank text files.
+  - [Colored Suggestions](#colored-suggestions) - Enable colorized autocomplete suggestions.
+  - [Highlight Selection](#highlight-selection) - Highlight matching selected text.
+  - [Big Save Button](#big-save-button) - Enlarge the save button.
+  - [List View](#list-view) - Display the text box tags in a list view.
+  - [Always On Top](#always-on-top) - Keep the app window on top of other windows.
+  - [Toggle Zoom](#toggle-zoom) - Toggle the zoom popup.
+  - [Toggle Thumbnail Panel](#toggle-thumbnail-panel) - Toggle the thumbnail panel.
+  - [Toggle Edit Panel](#toggle-edit-panel) - Toggle the edit panel.
+  - [Vertical View](#vertical-view) - Switch between horizontal and vertical view.
+  - [Swap Image Text Side](#swap-image-text-side) - Swap the image and text sides.
+  - [Image Display Quality](#image-display-quality) - Adjust image display quality.
+  - [Loading Order](#loading-order) - Set the order for loading images and text files.
+  - **Autocomplete Settings**
+    - [Dictionary](#dictionary) - Choose the autocomplete dictionary.
+    - [Threshold](#threshold) - Set the autocomplete threshold.
+    - [Quantity](#quantity) - Set the number of autocomplete suggestions.
+    - [Match Mode](#match-mode) - Set the autocomplete match mode.
+  - [Reset Settings](#reset-settings) - Reset all settings to default.
+  - [Open Settings File...](#open-settings-file) - Open the settings file.
+  - [Open MyTags File...](#open-mytags-file) - Open the mytags file.
 
 
-<!--####################################################################################################-->
-<!--####################################################################################################-->
-<!--####################################################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
 
 
-# ✂️Shortcuts
+# Shortcuts
 
 
-### ALT+LEFT/RIGHT
-*(Navigate between img-txt pairs)*
+## ALT+LEFT/RIGHT
+[⬆️](#index) *(Navigate between img-txt pairs)*
 
 With the primary text box in focus, press `ALT+LEFT` or `ALT+RIGHT` to move between img-txt pairs.
 
@@ -101,11 +104,8 @@ With the primary text box in focus, press `ALT+LEFT` or `ALT+RIGHT` to move betw
 - `ALT+RIGHT` moves forward to the next image.
 
 
----
-
-
-### SHIFT+DEL
-*(Delete the current pair)*
+## SHIFT+DEL
+[⬆️](#index) *(Delete the current pair)*
 
 Press `SHIFT+DEL` to move the displayed image and text file to a trash folder.
 
@@ -115,29 +115,20 @@ Press `SHIFT+DEL` to move the displayed image and text file to a trash folder.
 - If the trash folder already contains a file with the same name, you will be prompted to overwrite it or cancel the operation.
 
 
----
-
-
-### ALT
-*(Cycle through autocomplete suggestions)*
+## ALT
+[⬆️](#index) *(Cycle through autocomplete suggestions)*
 
 With the primary text box in focus, press `LEFT ALT` or `RIGHT ALT` to move the autocomplete selector left or right.
 
 
----
-
-
-### TAB
-*(Insert the selected autocomplete tag)*
+## TAB
+[⬆️](#index) *(Insert the selected autocomplete tag)*
 
 With the primary text box in focus, press `TAB` to insert the selected autocomplete tag.
 
 
----
-
-
-### CTRL+S
-*(Save the current text file)*
+## CTRL+S
+[⬆️](#index) *(Save the current text file)*
 
 With the primary text box in focus, press `CTRL+S` to save the text to the paired text file.
 
@@ -146,48 +137,34 @@ With the primary text box in focus, press `CTRL+S` to save the text to the paire
 - Also available via the `Save` button.
 
 
----
+## CTRL+E
+[⬆️](#index) *(Jump to the next empty text file)*
 
-
-### CTRL+E
-*(Jump to the next empty text file)*
-
-With the primary text box in focus, press `CTRL+E` to jump to the next empty text file from the current index position.
+With the primary text box in focus, press `CTRL+E` to jump to the next img-txt pair where the text file is empty or does not exist.
 
 - Also available via the index entry right-click context menu.
 
 
----
-
-
-### CTRL+R
-*(Jump to a random img-txt pair)*
+## CTRL+R
+[⬆️](#index) *(Jump to a random img-txt pair)*
 
 With the primary text box in focus, press `CTRL+R` to jump to a random img-txt pair.
 
 - Also available via the index entry right-click context menu.
 
 
----
-
-
-### CTRL+F
-*(Highlight all duplicate words)*
+## CTRL+F
+[⬆️](#index) *(Highlight all duplicate words)*
 
 With the primary text box in focus, press `CTRL+F` to highlight any duplicate words.
 
-- All matching words will be highlighted with the same color, but colors are randomized each time the hotkey is pressed.
-- This matches any duplicate string of text (minimum of 3 characters) and not just tags or words.
-- Words shorter than 3 characters or words that appear only once will not be highlighted.
-- Example text: "this cute **dog**, happy **dog**gy, small **dog**"
+- All matching words will be highlighted with the same color.
+- This matches any duplicate string of text (minimum of 3 characters), not just tags or words.
 - Also available via the primary text box right-click context menu.
 
 
----
-
-
-### CTRL+Z / CTRL+Y
-*(Undo/Redo)*
+## CTRL+Z / CTRL+Y
+[⬆️](#index) *(Undo/Redo)*
 
 With the primary text box in focus, press `CTRL+Z` to undo the last action or `CTRL+Y` to redo the last undo.
 
@@ -195,19 +172,14 @@ With the primary text box in focus, press `CTRL+Z` to undo the last action or `C
 - Also available via the primary text box right-click context menu.
 
 
----
+## CTRL+W
+[⬆️](#index) *(Close the app)*
+
+Press `CTRL+W` to immediately close the app
 
 
-### CTRL+W
-*(Close the app)*
-
-Press `CTRL+W` to immediately close the app.
-
----
-
-
-### F1 (Popup Zoom)
-*(toggle zoom popup)*
+## F1 (Popup Zoom)
+[⬆️](#index) *(Toggle zoom popup)*
 
 The Popup Zoom feature allows you to create a small popup window beside the mouse that displays a zoomed view of the image underneath.
 
@@ -217,22 +189,16 @@ Shortcuts:
   - Hold `Shift` while scrolling to adjust the popup size.
 
 
----
-
-
-### F2
-*(Open the Image-Grid view)*
+## F2
+[⬆️](#index) *(Open the Image-Grid view)*
 
 With the primary text box in focus, press `F2` to open the Image-Grid view.
 
-- See the [Image-Grid](#image-grid) section for more information.
+- **See:** [Image-Grid](#image-grid) for more information.
 
 
----
-
-
-### F4
-*(Open the current image in your default editor)*
+## F4
+[⬆️](#index) *(Open the current image in your default editor)*
 
 Once you have set your default image editor, you can open the current image in it by pressing `F4` with the image in focus.
 
@@ -246,41 +212,33 @@ Once you have set your default image editor, you can open the current image in i
   - You can change the default image editor at any time by repeating the steps above.
 
 
----
-
-
-### F5
-*(Open Batch Tag Edit)*
+## F5
+[⬆️](#index) *(Open Batch Tag Edit)*
 
 With the primary text box in focus, press `F5` to open Batch Tag Edit.
 
-- See the [Batch Tag Edit](#batch-tag-edit) section for more information.
+- **See:** [Batch Tag Edit](#batch-tag-edit) for more information.
 
 
----
+## Middle-click
+[⬆️](#index) *(Delete a tag)*
+
+Hover over the tag you want to delete and press the middle mouse button to delete it.
+
+- The entire comma-separated value will be deleted.
+- Ensure the [Clean-Text](#clean-text) setting is enabled for the deletion to work.
 
 
-### Middle-click
-*(Delete a tag)*
-
-- **Usage:**
-  - **Hover Over the Tag**: Move your mouse cursor over the tag you want to delete.
-  - **Middle-Click**: Press the middle mouse button to delete the entire tag.
-- **Tips:**
-  - The entire comma-separated value will be deleted.
-  - Ensure that the text cleaning feature is enabled for the deletion to work.
+<!--###########################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
 
 
-<!--####################################################################################################-->
-<!--####################################################################################################-->
-<!--####################################################################################################-->
+# Text Tools
 
 
-# 📜Text Tools
-
-
-### Search and Replace
-*(Find and replace text across all text files)*
+## Search and Replace
+[⬆️](#index) *(Find and replace text across all text files)*
 
 Use this tool to search for a string of text across all text files in the selected directory. If a match is found, it will be replaced exactly with the given text.
 
@@ -300,11 +258,8 @@ Use this tool to search for a string of text across all text files in the select
 > - Pressing `Undo` will restore the text backup. `Undo` only creates one history of backups, and using another tool will erase the previous backup.
 
 
----
-
-
-### Prefix
-*(Insert text at the start of all text files)*
+## Prefix
+[⬆️](#index) *(Insert text at the start of all text files)*
 
 Use this tool to prefix all text files in the selected directory with the entered text. This means that the entered text will appear at the start of each text file.
 
@@ -319,11 +274,8 @@ Use this tool to prefix all text files in the selected directory with the entere
   - The `Undo` button can revert the last prefix action if needed.
 
 
----
-
-
-### Append
-*(Insert text at the end of all text files)*
+## Append
+[⬆️](#index) *(Insert text at the end of all text files)*
 
 Use this tool to append all text files in the selected directory with the entered text. This means that the entered text will appear at the end of each text file.
 
@@ -338,13 +290,10 @@ Use this tool to append all text files in the selected directory with the entere
   - The `Undo` button can revert the last append action if needed.
 
 
----
+## AutoTag
+[⬆️](#index) *(Automatically tag images using ONNX vision models)*
 
-
-### AutoTag
-*(Automatically tag images using ONNX vision models)*
-
-Use this tool to automatically analyze images and generate tags based on the ONNX vision model.
+Use this tool to automatically analyze images and generate tags using the selected ONNX vision model.
 
 - **Access:**
   - Via the img-txt Viewer toolbar tab: `AutoTag`
@@ -367,11 +316,8 @@ img-txt_viewer/
 ```
 
 
----
-
-
-### Filter
-*(Filter pairs based on text, missing text files, and more)*
+## Filter
+[⬆️](#index) *(Filter pairs based on text, missing text files, and more)*
 
 Use this tool to filter img-txt pairs based on specific criteria.
 
@@ -392,11 +338,8 @@ Use this tool to filter img-txt pairs based on specific criteria.
   - Press `Clear` to remove filters.
 
 
----
-
-
-### Highlight
-*(Always highlight specific text)*
+## Highlight
+[⬆️](#index) *(Always highlight specific text)*
 
 Specify text to highlight when moving to a new img-txt pair.
 
@@ -412,11 +355,8 @@ Specify text to highlight when moving to a new img-txt pair.
   - Press `Clear` to remove highlights.
 
 
----
-
-
-### Font
-*(Adjust the font size and line height)*
+## Font
+[⬆️](#index) *(Adjust the font size and line height)*
 
 Customize text appearance by adjusting font size and line height.
 
@@ -428,11 +368,8 @@ Customize text appearance by adjusting font size and line height.
   - Changes apply in real-time.
 
 
----
-
-
-### My Tags
-*(Add your custom tags for autocomplete suggestions)*
+## My Tags
+[⬆️](#index) *(Add your custom tags for autocomplete suggestions)*
 
 Quickly edit the `my_tags.csv` file to add custom tags to the autocomplete dictionary.
 
@@ -457,11 +394,8 @@ Quickly edit the `my_tags.csv` file to add custom tags to the autocomplete dicti
   - Regularly save and refresh to update suggestions.
 
 
----
-
-
-### Stats
-*(Display various file stats)*
+## Stats
+[⬆️](#index) *(Display various file stats)*
 
 Display statistics about the current datasets images and text contents.
 
@@ -515,13 +449,11 @@ Calculated statistics include:
   - Top 5 Longest Words
   - Top 50 Most Common Words
   - Character Occurrence
-  - Unique Captions
-
----
+  - Unique Caption
 
 
-### Batch Tag Edit
-*(Edit and manage tags with a user-friendly interface)*
+## Batch Tag Edit
+[⬆️](#index) *(Edit and manage tags with a user-friendly interface)*
 
 Use the Batch Tag Edit tool to edit and manage tags across all files.
 
@@ -544,11 +476,8 @@ Use the Batch Tag Edit tool to edit and manage tags across all files.
   - Use revert options before saving to undo changes.
 
 
----
-
-
-### Create Wildcard From Captions
-*(Combine all captions into one text file)*
+## Create Wildcard From Captions
+[⬆️](#index) *(Combine all captions into one text file)*
 
 Combine all image captions into a single file.
 
@@ -560,18 +489,15 @@ Combine all image captions into a single file.
   - Captions are saved as `combined_captions.txt` in the directory.
 
 
----
-
-
-### Cleanup Text
-*(Fix typos across all text files)*
+## Cleanup Text
+[⬆️](#index) *(Fix typos across all text files)*
 
 Clean text files to fix issues like duplicate tags and extra spaces.
 
 - **Access:**
   - Via the `Tools` > `Batch Operations` > `Cleanup Text...` menu.
 - **Tips:**
-  - Enable the `Clean-Text` setting to auto-clean when saving.
+  - Enable the [Clean-Text](#clean-text) setting to auto-clean when saving.
   - Regular cleaning maintains readability.
 - **Example:**
   - Before: `dog,, ,dog,solo,  ,happy  ,,`
@@ -583,19 +509,16 @@ Clean text files to fix issues like duplicate tags and extra spaces.
   - Adding spaces after commas.
 
 
----
+<!--###########################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
 
 
-<!--####################################################################################################-->
-<!--####################################################################################################-->
-<!--####################################################################################################-->
+# Image Tools
 
 
-# 📷Image Tools
-
-
-### Batch Resize Images
-*(Resize all images using various methods and conditions)*
+## Batch Resize Images
+[⬆️](#index) *(Resize all images using various methods and conditions)*
 
 Use this tool to resize all images in a folder according to your needs.
 
@@ -636,11 +559,8 @@ Use this tool to resize all images in a folder according to your needs.
   - Click the `?` button for detailed help.
 
 
----
-
-
-### Resize Image
-*(Resize the current image by exact resolution or percentage)*
+## Resize Image
+[⬆️](#index) *(Resize the current image by exact resolution or percentage)*
 
 Adjust the size of the currently displayed image.
 
@@ -662,11 +582,8 @@ Adjust the size of the currently displayed image.
   - Real-time updates show new dimensions and estimated size.
 
 
----
-
-
-### Batch Crop Images
-*(Crop all images to a specified resolution)*
+## Batch Crop Images
+[⬆️](#index) *(Crop all images to a specified resolution)*
 
 Crop and resize multiple images to a specific resolution.
 
@@ -685,11 +602,8 @@ Crop and resize multiple images to a specific resolution.
   - Images smaller than the target resolution are resized before cropping.
 
 
----
-
-
-### Crop Image
-*(Crop an image or GIF using various methods and tools)*
+## Crop Image
+[⬆️](#index) *(Crop an image or GIF using various methods and tools)*
 
 Use the **CropUI** tool to precisely crop the current image or GIF.
 
@@ -713,11 +627,8 @@ Use the **CropUI** tool to precisely crop the current image or GIF.
   - Access the **Help** menu for detailed instructions.
 
 
----
-
-
-### Upscale Image
-*(Upscale images using models like R-ESRGAN, AnimeSharp-4x, and UltraSharp-4x)*
+## Upscale Image
+[⬆️](#index) *(Upscale images using models like R-ESRGAN, AnimeSharp-4x, and UltraSharp-4x)*
 
 Enhance image quality using AI upscaling models.
 
@@ -745,11 +656,8 @@ This tool utilizes [Xinntao's Portable ESRGAN executable files (NCNN).](https://
   - Upscaling may take time depending on image size and model.
 
 
----
-
-
-### Find Duplicate Files
-*(Identify and manage duplicate files)*
+## Find Duplicate Files
+[⬆️](#index) *(Identify and manage duplicate files)*
 
 Scan folders to find and handle duplicate files.
 
@@ -773,11 +681,8 @@ Scan folders to find and handle duplicate files.
   - **Delete Duplicates:** Permanently delete duplicates in `_Duplicate__Files`.
 
 
----
-
-
-### Expand
-*(Expand images to a square ratio)*
+## Expand
+[⬆️](#index) *(Expand images to a square ratio)*
 
 Expand the current image to a square aspect ratio.
 
@@ -791,14 +696,11 @@ Expand the current image to a square aspect ratio.
   - Copies associated text files with `_ex` appended.
 - **Output:**
   - A portrait image would expand like this: *input=*`|-|`, *output=*`|--|`
-  - A landscape image would expand like this: *input=*`|---|`, *output=*`|--|`
+  - A landscape image would expand like this: *input=|`, *output=*`|--|`
 
 
----
-
-
-### Edit Image Panel
-*(Adjust image properties like brightness, contrast, etc.)*
+## Edit Image Panel
+[⬆️](#index) *(Adjust image properties like brightness, contrast, etc.)*
 
 Fine-tune image appearance by adjusting various properties.
 
@@ -826,15 +728,16 @@ Fine-tune image appearance by adjusting various properties.
   - Decide whether to overwrite the original image when saving.
 
 
-<!--####################################################################################################-->
-<!--####################################################################################################-->
-<!--####################################################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
 
 
-# 📦Other Tools
+# Other Tools
 
-### Batch Rename/Convert
-*(Rename and convert images sequentially with padded zeros)*
+
+## Batch Rename/Convert
+[⬆️](#index) *(Rename and convert images sequentially with padded zeros)*
 
 Rename and optionally convert images in bulk.
 
@@ -854,16 +757,15 @@ Rename and optionally convert images in bulk.
   - Ensure files are properly paired before renaming.
 
 
----
-
-
-### Image-Grid
-*(Open the Image-Grid view)*
+## Image-Grid
+[⬆️](#index) *(Open the Image-Grid view)*
 
 Browse images in a grid layout for easy selection.
 
 - **Access:**
-  - Press `F2` or via the image `View` menu, or image right-click context menu.
+  - Press `F2`
+  - Via the image `View` menu
+  - Via the image right-click context menu.
 - **Features:**
   - **Thumbnail Size:** Adjust using the slider.
   - **Auto-Close:** Automatically close after selecting an image.
@@ -880,112 +782,8 @@ Browse images in a grid layout for easy selection.
   - **Load All:** Be cautious as loading many images may be slow.
 
 
-<!--####################################################################################################-->
-<!--####################################################################################################-->
-<!--####################################################################################################-->
-
-
-# ⚙️Settings
-
-
-### Auto-Save
-*(Save text automatically when switching pairs)*
-
-Automatically save text when certain actions occur.
-
-- **Access:**
-  - Via the `Auto-Save` Checkbutton.
-- **Triggers:**
-  - Switching between img-txt pairs.
-  - Changing the active directory.
-  - Closing the application.
-- **Features:**
-  - Works with `Clean-Text` option to tidy text before saving.
-
-
----
-
-
-### Clean-Text
-*(Automatically clean text files when saving)*
-
-- **Access:**
-  - Via `Options` > `Clean-Text`.
-
-
----
-
-
-### Auto-Delete Blank Files
-*(Automatically delete blank text files)*
-
-- **Access:**
-  - Via `Options` > `Auto-Delete Blank Files`.
-
----
-
-
-### Colored Suggestions
-*(Enable colorized autocomplete suggestions)*
-
-- **Access:**
-  - Via `Options` > `Colored Suggestions`.
-
----
-
-
-### Highlight Selection
-*(Highlight matching selected text)*
-
-- **Access:**
-  - Via `Options` > `Highlight Selection`.
-
-
----
-
-
-### Big Save Button
-*(Enlarge the save button)*
-
-- **Access:**
-  - Via `Options` > `Big Save Button`.
-
----
-
-
-### List View
-*(Display the text box tags in a list view)*
-
-- **Access:**
-  - Via `Options` > `List View`.
-
-
----
-
-
-### Always On Top
-*(Keep the app window on top of other windows)*
-
-- **Access:**
-  - Via `Options` > `Always On Top`.
-
-
----
-
-
-### Toggle Zoom
-*(Toggle the zoom popup)*
-
-- **Access:**
-  - Via `Options` > `Toggle Zoom`.
-  - Via image `View` menu.
-
-
----
-
-
-### Thumbnail Panel
-*(Display thumbnails for quick navigation)*
+## Thumbnail Panel
+[⬆️](#index) *(Display thumbnails for quick navigation)*
 
 View and navigate images using thumbnails.
 
@@ -1001,131 +799,320 @@ View and navigate images using thumbnails.
   - Customize thumbnail size to suit your preference.
 
 
----
+<!--###########################################################################-->
+<!--###########################################################################-->
+<!--###########################################################################-->
 
 
-### Toggle Edit Panel
-*(Toggle the edit panel)*
+# Settings
+
+
+## Auto-Save
+[⬆️](#index) *(Save text automatically when switching pairs)*
+
+Automatically save text when certain actions occur.
+
+- **Access:**
+  - Via the `Auto-Save` checkbox.
+- **Triggers:**
+  - Switching between img-txt pairs.
+  - Changing the active directory.
+  - Closing the application.
+- Works with the [Clean-Text](#clean-text) option to tidy text before saving.
+
+
+## Clean-Text
+[⬆️](#index) *(Automatically clean text files when saving)*
+
+Automatically clean up the text when saving, fixing issues like duplicate tags and extra spaces.
+
+- **Access:**
+  - Via `Options` > `Clean-Text`.
+- **Functionality:**
+  - Removes duplicates.
+  - Fixes punctuation and spacing.
+  - Trims leading/trailing commas and spaces.
+  - Adds spaces after commas.
+- **See:** [Cleanup Text](#cleanup-text) for more information.
+
+
+## Auto-Delete Blank Files
+[⬆️](#index) *(Automatically delete blank text files)*
+
+- **Access:**
+  - Via `Options` > `Auto-Delete Blank Files`.
+- **Functionality:**
+  - Deletes text files with no content when saving.
+  - Prevents empty text files from cluttering the directory.
+  - If disabled, blank files are created/retained when saving.
+
+
+## Colored Suggestions
+[⬆️](#index) *(Enable colorized autocomplete suggestions)*
+
+Enable this option to colorize autocomplete suggestions based on their category.
+
+- **Access:**
+  - Via `Options` > `Colored Suggestions`.
+- **Functionality:**
+  - Colorizes autocomplete suggestions for better visibility.
+  - Colors are related to the dictionary used.
+  - Tags from `MyTags` and `English Dictionary` are always black.
+- **Color Codes:**
+  - **Danbooru:**
+    - General: `Black`
+    - Artists: `Red`
+    - Copyright: `Magenta`
+    - Characters: `Green`
+    - Meta: `Orange`
+  - **e621:**
+    - General: `Black`
+    - Artists: `Yellow`
+    - Copyright: `Magenta`
+    - Characters: `Green`
+    - Species: `Orange`
+    - Meta: `Red`
+    - Lore: `Green`
+  - **Derpibooru:**
+    - General: `Black`
+    - Official Content: `Yellow`
+    - Species: `Light Orange`
+    - OC: `Pink`
+    - Rating: `Blue`
+    - Body Type: `Gray`
+    - Character: `Teal`
+    - OC: `Light-Purple`
+    - Error: `Red`
+    - Official Content: `Dark-Orange`
+    - OC: `Light-Pink`
+
+
+## Highlight Selection
+[⬆️](#index) *(Highlight matching text when selecting)*
+
+- **Access:**
+  - Via `Options` > `Highlight Selection`.
+- **Functionality:**
+  - When enabled, selecting text in the text box will automatically highlight all other instances of the selected text.
+
+
+## Big Save Button
+[⬆️](#index) *(Enlarge the save button)*
+
+- **Access:**
+  - Via `Options` > `Big Save Button`.
+- **Functionality:**
+  - Increases the size of the save button for easier access.
+
+
+## List View
+[⬆️](#index) *(Display the text box tags in a list view)*
+
+- **Access:**
+  - Via `Options` > `List View`.
+- **Functionality:**
+  - Changes the appearance of the primary text box tags to a list view.
+  - Each tag is displayed on a new line.
+  - Pressing `,` or `Enter` adds a new line.
+  - Text is reformatted back to a comma-separated list when saving.
+
+
+## Always On Top
+[⬆️](#index) *(Keep the app window on top of other windows)*
+
+- **Access:**
+  - Via `Options` > `Always On Top`.
+- **Functionality:**
+  - Keeps the application window on top of other windows.
+  - Useful for multitasking or referencing other content.
+
+
+## Toggle Zoom
+[⬆️](#index) *(Toggle the zoom popup)*
+
+- **Access:**
+  - Via `Options` > `Toggle Zoom`.
+  - Via image `View` menu.
+- **Functionality:**
+  - Toggles the zoom popup feature on or off.
+  - Use `F1` to toggle the zoom popup.
+- **See:** [F1 (Popup Zoom)](#f1-popup-zoom) for more information.
+
+
+## Toggle Thumbnail Panel
+[⬆️](#index) *(Display thumbnails for quick navigation)*
+
+- **Access:**
+  - Via `Options` > `Toggle Thumbnail Panel`
+  - Via image `View` menu.
+- **Functionality:**
+  - Toggles the thumbnail panel on or off.
+- **See:** [Thumbnail Panel](#thumbnail-panel) for more information.
+
+
+## Toggle Edit Panel
+[⬆️](#index) *(Toggle the edit panel)*
 
 - **Access:**
   - Via `Options` > `Toggle Edit Panel`
   - Via image `View` menu.
+- **Functionality:**
+  - Toggles the visibility of the edit image panel.
+- **See:** [Edit Image Panel](#edit-image-panel) for more information.
 
 
----
-
-
-### Vertical View
-*(Switch between horizontal and vertical view)*
+## Vertical View
+[⬆️](#index) *(Switch between horizontal and vertical view)*
 
 - **Access:**
   - Via `Options` > `Vertical View`.
   - Via image `View` menu.
+- **Functionality:**
+  - Switches between horizontal and vertical view modes.
+  - Changes the layout of the image and text frames.
 
 
----
-
-
-### Swap Image Text Side
-*(Swap the image and text sides)*
+## Swap Image Text Side
+[⬆️](#index) *(Swap the image and text sides)*
 
 - **Access:**
   - Via `Options` > `Swap img-txt Sides`.
   - Via image `View` menu.
+- **Functionality:**
+  - Swaps the positions of the image and text frames in the application layout
 
 
----
-
-
-### Image Display Quality
-*(Adjust image display quality)*
+## Image Display Quality
+[⬆️](#index) *(Adjust image display quality)*
 
 - **Access:**
   - Via `Options` > `Image Display Quality`.
   - Via image `View` menu.
+- **Functionality:**
+  - Adjusts the image display quality for better performance.
+  - Options include `Low`, `Medium`, and `High`.
+  - The `Medium` *(default)* setting should be sufficient for most users.
+  - Lower quality settings may improve performance on slower systems.
 
 
----
-
-
-### Loading Order
-*(Set the order for loading images and text files)*
+## Loading Order
+[⬆️](#index) *(Set the order for loading images and text files)*
 
 - **Access:**
   - Via `Options` > `Loading Order`.
+- **Functionality:**
+  - Choose the order in which files are loaded.
+  - Options include:
+    - Name *(default)*
+    - File size
+    - Date created
+    - Extension
+    - Last Access time
+    - Last write time
+  - Along with the order, you can choose to sort in ascending or descending order.
+  - Only image file stats are used for sorting.
 
 
----
-
-### Dictionary
-*(Choose the autocomplete dictionary)*
+## Dictionary
+[⬆️](#index) *(Choose the autocomplete dictionary)*
 
 - **Access:**
   - Via `Options` > `Autocomplete` > `Dictionary`.
   - Via the `☰` menu on the autocomplete row.
+- **Functionality:**
+  - Choose between the `English dictionary`, `Danbooru`, `Danbooru (safe)`, `e621`, and `Derpibooru` dictionaries.
+  - Multiple dictionaries can be enabled at once, but the suggestions are limited by the `Threshold` setting.
+  - You can disable all dictionaries and just use only `MyTags`.
+- **Usage Tips:**
+  - `English Dictionary` + `Danbooru (safe)` is a good choice for general use.
 
 
----
-
-
-### Threshold
-*(Set the autocomplete threshold)*
+## Threshold
+[⬆️](#index) *(Set the autocomplete threshold)*
 
 - **Access:**
   - Via `Options` > `Autocomplete` > `Threshold`.
   - Via the `☰` menu on the autocomplete row.
+- **Description:**
+  - Adjusts the maximum number of tags the autocomplete engine considers when generating suggestions. A higher threshold may provide more comprehensive suggestions but could impact performance. Lowering the threshold can speed up suggestion generation but might miss some relevant tags.
+  - Autocomplete dictionaries are optimized to have `~100,000` tags each.
+- **Functionality:**
+  - **Slow**: 275,000 tags
+  - **Normal** *(default)*: 130,000 tags
+  - **Fast**: 75,000 tags
+  - **Faster**: 40,000 tags
+- **Usage Tips:**
+  - Increase the threshold if you want a wider range of suggestions and your system can handle the load.
+  - Decrease the threshold to improve performance if you notice slowdowns while typing.
 
 
----
-
-
-### Quantity
-*(Set the number of autocomplete suggestions)*
+## Quantity
+[⬆️](#index) *(Set the number of autocomplete suggestions)*
 
 - **Access:**
   - Via `Options` > `Autocomplete` > `Quantity`.
   - Via the `☰` menu on the autocomplete row.
+- **Description:**
+  Defines how many autocomplete suggestions are displayed at once. Adjusting this setting allows you to control the number of options you see, helping to keep the interface clean or providing more choices as needed.
+- **Usage Tips:**
+  - Increase the quantity to view more suggestions simultaneously.
+  - Decrease the quantity for a simplified view with fewer suggestions.
 
 
----
-
-
-### Match Mode
-*(Set the autocomplete match mode)*
+## Match Mode
+[⬆️](#index) *(Set the autocomplete match mode)*
 
 - **Access:**
   - Via `Options` > `Autocomplete` > `Match Mode`.
   - Via the `☰` menu on the autocomplete row.
+- **Description:**
+  Determines how your input text is matched against available tags. Different match modes can affect the relevance and ordering of suggestions based on your typing patterns.
+- **Functionality:**
+  - Mode: `Match Whole String`
+    - All text between commas in the current selection is used for matching.
+  - Mode: `Match Last Word`
+    - Only the last word of the input string is used for matching.
+- **Usage Tips:**
+  - Experiment with different match modes to find the one that best fits your workflow.
+  - Choose a match mode that complements the types of tags or keywords you frequently use.
+  - The mode `Match Whole String` is recommended for `booru` tags.
+  - The mode `Match Last Word` is recommended for the `English Dictionary`.
 
 
----
-
-
-### Reset Settings
-*(Reset all settings to default)*
+## Reset Settings
+[⬆️](#index) *(Reset all settings to default)*
 
 - **Access:**
   - Via `Options` > `Reset Settings`.
+- **Functionality:**
+  - Resets all settings to their default values and restores the program to its initial state.
+  - Creates a set of guided dialogs to help reset and set your new settings.
+  - Does not affect the currently selected director.
 
 
----
-
-
-### Open Settings File...
-*(Open the settings file)*
+## Open Settings File...
+[⬆️](#index) *(Open the settings file)*
 
 - **Access:**
   - Via `Options` > `Open Settings File...`
+- **Functionality:**
+  - Opens the `settings.cfg` file in your system default text editor.
+  - Allows manual editing of settings for advanced users.
+- **Usage Tips:**
+  - the `settings.cfg` file can also be deleted to reset all settings to default.
 
 
----
-
-
-### Open MyTags File...
-*(Open the mytags file)*
+## Open MyTags File...
+[⬆️](#index) *(Open the mytags file)*
 
 - **Access:**
   - Via `Options` > `Open MyTags File...`
+- **Functionality:**
+  - Opens the `my_tags.csv` file in your system default text editor.
+  - Allows manual editing of custom tags for autocomplete suggestions.
+- **Usage Tips:**
+  - Prioritize important tags by moving them to the top.
+  - Restart the app to update the suggestions.
 
 
----
+[⬆️](#index)
